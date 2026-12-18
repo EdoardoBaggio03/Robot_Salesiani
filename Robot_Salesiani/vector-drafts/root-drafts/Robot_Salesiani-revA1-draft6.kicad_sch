@@ -1,0 +1,442 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid c419b90a-c2a3-454e-9cd3-81d89fda9ae3)
+	(title_block
+		(title "Robot Salesiani - Rev A.1 - ESP32-S3 educational robot main board")
+		(date "2026-12-18")
+		(rev "A.1")
+		(company "Robot Salesiani")
+		(comment 1 "Single source of truth: EasyEDA ROBOT SALES Rev A.1 (Untitled project folder exports)")
+		(comment 2 "Inter-sheet nets use global labels; rails use power symbols; PWR_FLAGs sit on each rail in its home sheet")
+	)
+	(paper "A3")
+	(lib_symbols)
+	(sheet
+		(at 25.4 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "6e500d96-74f0-4da3-9657-3acd36b9eaa1")
+		(property "Sheetname" "01_MCU_USB"
+			(at 25.4 37.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_MCU_USB.kicad_sch"
+			(at 25.4 69.1684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "c746105c-8d73-4303-ad21-e67a6be286a9")
+		(property "Sheetname" "02_Power_Charger"
+			(at 101.6 37.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_Power_Charger.kicad_sch"
+			(at 101.6 69.1684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "6fc4d2e7-5361-41a5-91c4-ed34e6818cba")
+		(property "Sheetname" "03_Motors_Encoders"
+			(at 177.8 37.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Motors_Encoders.kicad_sch"
+			(at 177.8 69.1684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254.0 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "9327f6a4-19d7-4ae0-a73c-3551a38f3d6b")
+		(property "Sheetname" "04_HMI_Audio_IMU"
+			(at 254.0 37.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_HMI_Audio_IMU.kicad_sch"
+			(at 254.0 69.1684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 330.2 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "c1e94fa7-d7da-43bf-aba3-48bd01a1d798")
+		(property "Sheetname" "05_Expansion_Bays"
+			(at 330.2 37.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_Expansion_Bays.kicad_sch"
+			(at 330.2 69.1684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(text "ESP32-S3-WROOM-1-N16R8"
+		(exclude_from_sim no)
+		(at 26.67 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab8e6b2f-0af4-4c63-9dc0-df1d7bf482b5")
+	)
+	(text "RESET / BOOT"
+		(exclude_from_sim no)
+		(at 26.67 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6d4fca8-811b-436b-87f4-9b3b053ef97f")
+	)
+	(text "USB-C + USBLC6-2SC6"
+		(exclude_from_sim no)
+		(at 26.67 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e879c47-d0f2-4f7d-99a0-aa1e8f405e8c")
+	)
+	(text "JST-VH 10 A battery"
+		(exclude_from_sim no)
+		(at 102.87 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff4e7797-f766-42d0-9beb-6e791a4c4602")
+	)
+	(text "BQ25606 1.49 A + NTC + LEDs"
+		(exclude_from_sim no)
+		(at 102.87 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7f062f9-8465-4d8f-9941-510a15dd2d39")
+	)
+	(text "MAX17048, lockout, 3 rails"
+		(exclude_from_sim no)
+		(at 102.87 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9d6e82d-68b9-4504-b84d-0b908aa1c3cb")
+	)
+	(text "2x DRV8873 (PH/EN)"
+		(exclude_from_sim no)
+		(at 179.07 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8daaf817-e3a8-41e0-94ec-b92c8ac8e930")
+	)
+	(text "IPROPI sense, SMBJ7.0A, 2x220 uF"
+		(exclude_from_sim no)
+		(at 179.07 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d57ccce-01b8-48cc-8193-280da42dea01")
+	)
+	(text "Motor + encoder connectors"
+		(exclude_from_sim no)
+		(at 179.07 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d330011d-3193-4e22-aec9-b5fd8df2764a")
+	)
+	(text "TCA9534, LSM6DS3TR-C"
+		(exclude_from_sim no)
+		(at 255.27 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04a9e889-473a-4a60-a728-79d733807863")
+	)
+	(text "Display SPI, MAX98357A, ICS-43434"
+		(exclude_from_sim no)
+		(at 255.27 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01cd2013-929d-4dd8-9c96-64721b6a08ba")
+	)
+	(text "74AHCT1G125 + 4x SK6812, keys"
+		(exclude_from_sim no)
+		(at 255.27 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "42f5d5d9-b3d3-40d6-8797-821537948ee2")
+	)
+	(text "3x 5-pin pogo bays"
+		(exclude_from_sim no)
+		(at 331.47 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3eec2cd1-aeab-433a-a99d-255f9f151676")
+	)
+	(text "VSEL jumper + 500 mA PPTC"
+		(exclude_from_sim no)
+		(at 331.47 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb6ec3a1-9574-411b-878a-a0943cac028b")
+	)
+	(text "100R + USBLC6-4SC6"
+		(exclude_from_sim no)
+		(at 331.47 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a0978a8-e059-41ae-8e92-dd872fdfc665")
+	)
+	(text "ROBOT SALESIANI  -  Rev A.1  -  hierarchical schematic"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 3.0 3.0)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3664c30-0ff2-49b5-96d5-78cafb8fd1a8")
+	)
+	(text "Sheets: 01 MCU + USB-C  |  02 Power  |  03 Motors + encoders  |  04 HMI, audio, IMU  |  05 Expansion bays"
+		(exclude_from_sim no)
+		(at 25.4 116.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "6969843e-e59d-42c9-b58e-7fba95c119c5")
+	)
+	(text "Every fitted symbol carries LCSC, MPN and Manufacturer fields (JLCPCB BOM/CPL). CN6 dock lands are DNP."
+		(exclude_from_sim no)
+		(at 25.4 121.92 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa07782d-a0b3-475d-a90e-a72db0c6ded2")
+	)
+	(text "GPIO: see Robot_Salesiani_RevA1_GPIO_BOM.xlsx. GPIO3/35/36/37/45/46 are no-connect; GPIO42 = DISP_DC, GPIO44 = DISP_CS."
+		(exclude_from_sim no)
+		(at 25.4 127.0 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "23343a16-788b-456e-9e52-b456a16d5c40")
+	)
+)

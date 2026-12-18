@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Robot_Salesiani_LCSC") (type "KiCad") (uri "${KIPRJMOD}/Robot_Salesiani_LCSC.kicad_sym") (options "") (descr "Robot Salesiani project symbols"))
+)

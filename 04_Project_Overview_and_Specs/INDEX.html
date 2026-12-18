@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robot Salesiani — Dashboard Tecnica Rev A.1</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --blue: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --orange: #f97316;
+      --orange-soft: #fff7ed;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --radius: 12px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #fff;
+      padding: 28px 32px 22px;
+      border-bottom: 4px solid var(--orange);
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    header h1 { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; }
+    header p { color: #cbd5e1; font-size: 0.95rem; margin-top: 4px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .badge.accent { background: var(--orange); border-color: var(--orange); color: #fff; }
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+    }
+    .tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      padding: 13px 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover { color: var(--blue); }
+    .tab-btn.active { color: var(--blue); border-bottom-color: var(--orange); }
+    main { max-width: 1280px; margin: 24px auto 48px; padding: 0 24px; }
+    .section { display: none; animation: fadeIn 0.2s ease; }
+    .section.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .kpi-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: var(--muted); letter-spacing: 0.04em; }
+    .kpi-val { font-size: 1.45rem; font-weight: 800; color: var(--ink); margin-top: 4px; }
+    .kpi-sub { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .card h2 { font-size: 1.15rem; font-weight: 800; margin-bottom: 12px; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+    .card h3 { font-size: 0.98rem; font-weight: 700; margin: 14px 0 8px; color: var(--blue); }
+    .doc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 14px;
+    }
+    .doc-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--blue);
+      border-radius: 10px;
+      padding: 14px 16px;
+      transition: transform 0.12s, border-color 0.12s;
+    }
+    .doc-link:hover { transform: translateY(-2px); border-left-color: var(--orange); background: var(--blue-soft); }
+    .doc-link strong { display: block; font-size: 0.95rem; color: var(--ink); }
+    .doc-link span { display: block; font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-top: 8px; }
+    th, td { padding: 9px 11px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    th { background: #f8fafc; font-weight: 700; color: #334155; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
+    tr:hover td { background: #f8fafc; }
+    code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.82rem; color: #0f172a; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 18px;
+    }
+    .media-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .media-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #fff;
+      cursor: zoom-in;
+    }
+    .media-cap { padding: 12px 16px; border-top: 1px solid #e2e8f0; }
+    .media-cap strong { display: block; font-size: 0.95rem; }
+    .media-cap p { font-size: 0.82rem; color: var(--muted); margin-top: 3px; }
+    .svg-frame {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+    .svg-frame img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.76rem; font-weight: 700; }
+    .pill-blue { background: var(--blue-soft); color: var(--blue); }
+    .pill-orange { background: var(--orange-soft); color: #c2410c; }
+    .pill-green { background: var(--green-soft); color: var(--green); }
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.9);
+      z-index: 200;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 8px; background: #fff; }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; padding: 20px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div>
+      <h1>Robot Salesiani — Technical Product Dashboard</h1>
+      <p>Piattaforma Robotica Educativa STEM Modulare (11–14 anni) · Hardware ESP32-S3 Rev A.1</p>
+    </div>
+    <div class="badges">
+      <span class="badge accent">Rev A.1 Verificata</span>
+      <span class="badge">PCB 95 × 84 mm (2L)</span>
+      <span class="badge">Rover 124 × 116 × 54 mm</span>
+      <span class="badge">210 Parti · $38,92 LCSC</span>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <button class="tab-btn active" onclick="openTab('overview', this)">1. Panoramica &amp; Documenti</button>
+    <button class="tab-btn" onclick="openTab('hardware', this)">2. Hardware, GPIO &amp; I²C</button>
+    <button class="tab-btn" onclick="openTab('mechanics', this)">3. Meccanica &amp; Baie Modulari</button>
+    <button class="tab-btn" onclick="openTab('bom', this)">4. BOM &amp; Costi</button>
+    <button class="tab-btn" onclick="openTab('drawings', this)">5. Tavole Tecniche SVG</button>
+    <button class="tab-btn" onclick="openTab('renders', this)">6. Galleria Render 3D</button>
+  </div>
+</nav>
+
+<main>
+  <!-- TAB 1: OVERVIEW -->
+  <section id="overview" class="section active">
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-label">Microcontrollore</div>
+        <div class="kpi-val">ESP32-S3-N16R8</div>
+        <div class="kpi-sub">16 MB Flash · 8 MB PSRAM · USB Nativa</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Dimensioni Rover</div>
+        <div class="kpi-val">124 × 116 × 54 mm</div>
+        <div class="kpi-sub">Ruote Ø46 mm · Luce da terra 7,0 mm</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Batteria &amp; Ricarica</div>
+        <div class="kpi-val">1S 3000 mAh</div>
+        <div class="kpi-sub">BQ25606 1,49 A (~2,3 h) · Autonomia ~3 h</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Costo PCBA (LCSC)</div>
+        <div class="kpi-val">$38,92 <span style="font-size:0.9rem;color:#64748b">(~€36)</span></div>
+        <div class="kpi-sub">210 parti · Totale rover ~€74–€101</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Ecosistema Modulare</div>
+        <div class="kpi-val">3 Baie 5-Pin</div>
+        <div class="kpi-sub">Front · Top · Bottom (PPTC + TVS + ID)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Documentazione Completa di Progetto</h2>
+      <div class="doc-grid">
+        <a class="doc-link" href="01_MASTER_SPEC_Robot_Salesiani.md" target="_blank">
+          <strong>01_MASTER_SPEC_Robot_Salesiani.md</strong>
+          <span>Visione STEM 11–14 anni, architettura Rev A.1, mappa GPIO completa, I²C, protezioni e budget energetico.</span>
+        </a>
+        <a class="doc-link" href="02_MECHANICAL_SPECS_FOR_FUSION.md" target="_blank">
+          <strong>02_MECHANICAL_SPECS_FOR_FUSION.md</strong>
+          <span>Quote esterne, regole stampa 3D, stackup asse Z, fori M3 (82×71 mm) e aperture scocca per Autodesk Fusion.</span>
+        </a>
+        <a class="doc-link" href="03_MODULAR_BAYS_STANDARD.md" target="_blank">
+          <strong>03_MODULAR_BAYS_STANDARD.md</strong>
+          <span>Standard magnetico pogo-pin 5 pin, polarizzazione N/S, tabella resistori GPIO_ID, 4 moduli e Dock 5V.</span>
+        </a>
+        <a class="doc-link" href="04_BOM_AND_COST_OVERVIEW.md" target="_blank">
+          <strong>04_BOM_AND_COST_OVERVIEW.md</strong>
+          <span>Analisi BOM LCSC per sottosistema, elenco componenti meccanici OTS, stima costi e checklist Release Gates.</span>
+        </a>
+        <a class="doc-link" href="05_Visuals_and_Drawings/README_VISUALS_AND_PROMPTS.md" target="_blank">
+          <strong>05_Visuals_and_Drawings/README</strong>
+          <span>Indice tavole ortografiche SVG, render ad alta risoluzione e libreria prompt coerenti Rev A.1.</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Principi di Sicurezza Scolastica Integrati (Hardware-First)</h2>
+      <table>
+        <thead><tr><th>Meccanismo</th><th>Implementazione Rev A.1</th><th>Beneficio in Classe (11–14 anni)</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Blocco Motori in Carica</strong></td><td>MOSFET <code>Q6</code> (AO3400A): <code>EXT</code> presente ⇒ <code>MOT_EN</code> = LOW</td><td>Impossibile far partire il robot mentre è collegato al PC via USB-C o sulla Dock.</td></tr>
+          <tr><td><strong>Protezione Termica LiPo</strong></td><td><code>BQ25606</code> + <code>NTC 10k B3435</code> (<code>R59</code>) su cella con PCM 10A</td><td>Profilo JEITA automatico (stop &lt;0 °C / &gt;60 °C) + timer sicurezza 10 h.</td></tr>
+          <tr><td><strong>Baie Anti-Cortocircuito</strong></td><td><code>PPTC 500 mA</code> + <code>100 Ω</code> serie + <code>USBLC6-4SC6</code> + magneti N/S</td><td>Respinge fisicamente moduli montati al contrario e si autoripristina in caso di corto.</td></tr>
+          <tr><td><strong>Protezione Transitori Motori</strong></td><td>TVS <code>SMBJ7.0A</code> (<code>D7</code>) + <code>2×220 µF/16V</code> su <code>VM 6V</code></td><td>Assorbe i picchi rigenerativi di frenata/inversione PWM proteggendo i <code>DRV8873</code>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 2: HARDWARE & GPIO -->
+  <section id="hardware" class="section">
+    <div class="card">
+      <h2>Bus I²C (GPIO1 SDA · GPIO2 SCL · Pull-up 4,7 kΩ) &amp; Pin Expander</h2>
+      <table>
+        <thead><tr><th>Indirizzo</th><th>Dispositivo</th><th>Rif. / LCSC</th><th>Funzione Principale</th></tr></thead>
+        <tbody>
+          <tr><td><code>0x20</code></td><td><strong>TCA9534PWR</strong></td><td><code>U2</code> · <code>C783615</code></td><td>Expander 8-bit: P0/P1 <code>L/R_FLT_N</code>, P2 <code>DISP_RST</code>, P3 <code>RUN_REQ</code>, P4 <code>AMP_EN</code>, P5 <code>PG_N</code></td></tr>
+          <tr><td><code>0x36</code></td><td><strong>MAX17048G+T10</strong></td><td><code>U3</code> · <code>C2682616</code></td><td>Fuel Gauge LiPo 1S (tensione cella e State of Charge % in tempo reale)</td></tr>
+          <tr><td><code>0x6A</code></td><td><strong>LSM6DS3TR-C</strong></td><td><code>U4</code> · <code>C967633</code></td><td>IMU 6-assi accelerometro + giroscopio (<code>INT1</code> diretto su <code>GPIO13</code>)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Mappa Rapida GPIO — ESP32-S3-WROOM-1-N16R8</h2>
+      <table>
+        <thead><tr><th>Sottosistema</th><th>GPIO Assegnati</th><th>Segnali &amp; Vincoli</th></tr></thead>
+        <tbody>
+          <tr><td><strong>USB Nativa &amp; Boot</strong></td><td><code>GPIO0</code>, <code>GPIO19</code>, <code>GPIO20</code></td><td><code>BOOT_N</code> (SW2, no cap), <code>USB_DM/DP</code> (22 Ω + <code>USBLC6-2SC6</code>)</td></tr>
+          <tr><td><strong>Trazione &amp; Corrente</strong></td><td><code>GPIO15–18</code>, <code>GPIO4</code>, <code>GPIO5</code></td><td><code>L/R_PWM</code>, <code>L/R_PH</code> → 2× <code>DRV8873</code>; <code>ISEN_L/R</code> (1,36 V @ 1,5 A stallo)</td></tr>
+          <tr><td><strong>Encoder Quadratura</strong></td><td><code>GPIO38</code>, <code>GPIO39</code>, <code>GPIO40</code>, <code>GPIO41</code></td><td><code>ENC_LA/LB</code>, <code>ENC_RA/RB</code> su unità hardware <code>PCNT</code> (pull-up 10k + RC)</td></tr>
+          <tr><td><strong>Display IPS (SPI)</strong></td><td><code>GPIO10–12</code>, <code>GPIO42</code>, <code>GPIO44</code></td><td><code>LCD_BL</code> (PWM Q1), <code>MOSI/SCK</code>, <code>DISP_DC</code>, <code>DISP_CS</code> (UART0 RX non disp.)</td></tr>
+          <tr><td><strong>Audio I²S</strong></td><td><code>GPIO21</code>, <code>GPIO47</code>, <code>GPIO43</code>, <code>GPIO48</code></td><td><code>WS</code>, <code>BCK</code>, <code>I2S_SPK</code> (<code>MAX98357A</code>), <code>I2S_MIC</code> (<code>ICS-43434</code>)</td></tr>
+          <tr><td><strong>HMI (LED + Tasti)</strong></td><td><code>GPIO14</code>, <code>GPIO9</code></td><td>4× <code>SK6812MINI-E</code> via <code>U7</code> 5V; <code>KEY_ADC</code> ladder 4 tasti (FWD/LEFT/RIGHT/OK)</td></tr>
+          <tr><td><strong>3 Baie Modulari</strong></td><td><code>GPIO6</code>, <code>GPIO7</code>, <code>GPIO8</code></td><td><code>ID_FRONT</code>, <code>ID_TOP</code>, <code>ID_BOTTOM</code> (ADC1 riconoscimento modulo / PWM servo)</td></tr>
+          <tr><td><strong>Non Connessi (NC)</strong></td><td><code>GPIO3</code>, <code>35–37</code>, <code>45–46</code></td><td>Riservati a Octal PSRAM (35–37) e Strapping (3/45/46) — flag NC verificato</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 3: MECHANICS & MODULES -->
+  <section id="mechanics" class="section">
+    <div class="card">
+      <h2>Impilamento Verticale (Stackup Asse Z per Autodesk Fusion)</h2>
+      <table>
+        <thead><tr><th>Quota Z (mm)</th><th>Spessore</th><th>Strato / Componente</th><th>Note CAD &amp; Tolleranze</th></tr></thead>
+        <tbody>
+          <tr><td><code>0,0 → 7,0</code></td><td>7,0 mm</td><td><strong>Luce da terra (Ground Clearance)</strong></td><td>Ruote Ø46 mm (asse a Z=23,0) + ruotino anteriore Ø14 mm</td></tr>
+          <tr><td><code>7,0 → 9,2</code></td><td>2,2 mm</td><td><strong>Fondo Guscio Inferiore (Blu Cobalto)</strong></td><td>Finestre pad Dock <code>CN6</code> e Baia Inferiore + magneti allineamento</td></tr>
+          <tr><td><code>9,2 → 29,2</code></td><td>20,0 mm</td><td><strong>Vano Batteria &amp; Motoriduttori</strong></td><td>LiPo 1S 3000 mAh (≤10,5 mm) in culla + NTC; motori 6V con encoder ai lati</td></tr>
+          <tr><td><code>29,2 → 31,2</code></td><td>2,0 mm</td><td><strong>Luce cavi &amp; Colonnine M3</strong></td><td>4 inserti M3 (passo 82,0 × 71,0 mm)</td></tr>
+          <tr><td><code>31,2 → 32,8</code></td><td>1,6 mm</td><td><strong>PCB Principale Rev A.1</strong></td><td>95,0 × 84,0 mm FR-4 2 strati · Assemblaggio Top-side</td></tr>
+          <tr><td><code>32,8 → 42,8</code></td><td>10,0 mm</td><td><strong>Componenti Top SMD</strong></td><td>Altezza max <code>L2</code> (7,0 mm), <code>C76/77</code> (7,0 mm), JST-VH/PH</td></tr>
+          <tr><td><code>42,8 → 51,5</code></td><td>8,7 mm</td><td><strong>Gruppo HMI Superiore</strong></td><td>Display IPS a filo, 4 keycap su <code>SW3–SW6</code>, barra diffusore LED</td></tr>
+          <tr><td><code>51,5 → 54,0</code></td><td>2,5 mm</td><td><strong>Scocca Superiore (Bianco Opaco)</strong></td><td>Pareti 2,2 mm · Cupola arrotondata + sede Top Bay</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Standard Baie Magnetiche 5-Pin &amp; Tabella Autoriconoscimento (<code>GPIO_ID</code>)</h2>
+      <p style="font-size:0.88rem;color:var(--muted);margin-bottom:10px;">
+        Pinout identico su tutte le 3 baie: <code>1: GND</code> · <code>2: VCC (3,3V o 5V, PPTC 500 mA)</code> · <code>3: SDA (3,3V)</code> · <code>4: SCL (3,3V)</code> · <code>5: GPIO_ID</code>. Polarizzazione magnetica anti-inversione: <strong>N</strong> lato Pin 1, <strong>S</strong> lato Pin 5.
+      </p>
+      <table>
+        <thead><tr><th>ID</th><th>Modulo</th><th>Baia Tipica</th><th>Resistore <code>R_ID</code></th><th>V<sub>ADC</sub> Attesa</th><th>VCC</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill pill-orange">ID 01</span></td><td><strong>Pinza Frontale Motorizzata</strong> (Servo MG90S)</td><td>Front Bay</td><td><code>1,0 kΩ</code> (1%)</td><td>0,30 V</td><td>5 V</td></tr>
+          <tr><td><span class="pill pill-orange">ID 02</span></td><td><strong>Porta-Penna Plotter Verticale</strong> (Pen Up/Down)</td><td>Top Bay</td><td><code>2,2 kΩ</code> (1%)</td><td>0,59 V</td><td>5 V</td></tr>
+          <tr><td><span class="pill pill-blue">ID 03</span></td><td><strong>Sensore Distanza ToF / Ultrasuoni</strong> (VL53L1X)</td><td>Front / Top</td><td><code>4,7 kΩ</code> (1%)</td><td>1,05 V</td><td>3,3 V</td></tr>
+          <tr><td><span class="pill pill-green">ID 04</span></td><td><strong>Line Follower 5-ch + Colore</strong> (I²C)</td><td>Bottom Bay</td><td><code>10,0 kΩ</code> (1%)</td><td>1,65 V</td><td>3,3 V</td></tr>
+          <tr><td><span class="pill pill-orange">ID 05</span></td><td><strong>Torretta Scanner ToF / LiDAR</strong></td><td>Top Bay</td><td><code>22,0 kΩ</code> (1%)</td><td>2,27 V</td><td>5 V</td></tr>
+          <tr><td><span class="pill pill-blue">ID 06</span></td><td><strong>Espansione Custom Studenti / LED Matrix</strong></td><td>Qualsiasi</td><td><code>47,0 kΩ</code> (1%)</td><td>2,72 V</td><td>3,3/5 V</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 4: BOM & COST -->
+  <section id="bom" class="section">
+    <div class="card">
+      <h2>Ripartizione BOM Elettronica Rev A.1 (LCSC · 2026-12-18)</h2>
+      <table>
+        <thead><tr><th>Sottosistema</th><th>Pezzi</th><th>Costo LCSC (USD)</th><th>Incidenza</th><th>Componenti Principali</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Alimentazione &amp; Ricarica</strong></td><td>21</td><td><strong>$10,93</strong></td><td>28,1%</td><td>BQ25606, TPS61088, TPS61023, TLV62569, L2 XAL7070 ($6,02), SMBJ7.0A</td></tr>
+          <tr><td><strong>Sensori, I²C &amp; Audio</strong></td><td>6</td><td><strong>$9,73</strong></td><td>25,0%</td><td>ICS-43434 ($4,29), MAX17048, LSM6DS3TR-C, MAX98357A, TCA9534</td></tr>
+          <tr><td><strong>Trazione &amp; Encoder</strong></td><td>6</td><td><strong>$8,45</strong></td><td>21,7%</td><td>2× DRV8873HPWPR ($8,30 tot.), connettori JST-PH motori/encoder</td></tr>
+          <tr><td><strong>MCU &amp; USB Nativa</strong></td><td>5</td><td><strong>$5,92</strong></td><td>15,2%</td><td>ESP32-S3-WROOM-1-N16R8 ($5,47), USB-C 16p, USBLC6-2SC6</td></tr>
+          <tr><td><strong>Passivi SMD (R/C)</strong></td><td>149</td><td><strong>$1,68</strong></td><td>4,3%</td><td>23× 22µF, 29× 100nF, 25× 10kΩ, 14× 100Ω, resistenze 1%</td></tr>
+          <tr><td><strong>3 Baie Modulari</strong></td><td>12</td><td><strong>$1,22</strong></td><td>3,1%</td><td>3× Header 5P, 3× VSEL 3P, 3× PPTC 500mA, 3× USBLC6-4SC6</td></tr>
+          <tr><td><strong>HMI (LED, Tasti, LCD Header)</strong></td><td>11</td><td><strong>$0,98</strong></td><td>2,5%</td><td>4× SK6812MINI-E, 74AHCT1G125, 4× TS-1088, H1 1×8</td></tr>
+          <tr style="background:#eff6ff;font-weight:800;"><td>TOTALE PCBA (escl. CN6 DNP)</td><td>210</td><td>$38,92</td><td>100%</td><td>~€36,00/scheda (sostituendo L2 in serie si risparmiano ~$5/pz)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 5: SVG DRAWINGS -->
+  <section id="drawings" class="section">
+    <div class="card">
+      <h2>Tavole Tecniche Ortografiche Vettoriali (Clicca per Ingrandire)</h2>
+      <p style="font-size:0.86rem;color:var(--muted);margin-bottom:16px;">Disegni SVG ad alta precisione generati dalle quote reali della PCB Rev A.1 (95 × 84 mm) e dallo stackup meccanico target (124 × 116 × 54 mm).</p>
+      <div class="svg-frame"><img src="05_Visuals_and_Drawings/01_Vista_Alto_Quotata.svg" alt="Vista dall'alto quotata" onclick="zoom(this)"></div>
+      <div class="svg-frame"><img src="05_Visuals_and_Drawings/02_Vista_Laterale_Stackup_Z.svg" alt="Sezione laterale stackup Z" onclick="zoom(this)"></div>
+      <div class="svg-frame"><img src="05_Visuals_and_Drawings/03_Vista_Frontale_Posteriore.svg" alt="Viste frontale e posteriore" onclick="zoom(this)"></div>
+      <div class="svg-frame"><img src="05_Visuals_and_Drawings/04_Schema_Blocchi_RevA1.svg" alt="Schema a blocchi Rev A.1" onclick="zoom(this)"></div>
+    </div>
+  </section>
+
+  <!-- TAB 6: RENDERS GALLERY -->
+  <section id="renders" class="section">
+    <div class="card">
+      <h2>Render Industriali Coerenti — Rev A.1 (Clicca per Ingrandire)</h2>
+      <div class="gallery-grid">
+        <div class="media-card">
+          <img src="05_Visuals_and_Drawings/renders/render_01_front_ortho.jpg" alt="Vista Ortogonale Frontale" onclick="zoom(this)">
+          <div class="media-cap"><strong>01 · Vista Ortogonale Frontale</strong><p>Muso pulito bianco opaco, filetto arancione, Baia Magnetica Frontale 5P con magneti laterali e ruote incassate.</p></div>
+        </div>
+        <div class="media-card">
+          <img src="05_Visuals_and_Drawings/renders/render_02_rear_ortho.jpg" alt="Vista Ortogonale Posteriore" onclick="zoom(this)">
+          <div class="media-cap"><strong>02 · Vista Ortogonale Posteriore</strong><p>Pannello posteriore con USB-C nativa, interruttore a slitta MSK12C02, LED carica rosso/blu e Top Bay sul dorso.</p></div>
+        </div>
+        <div class="media-card">
+          <img src="05_Visuals_and_Drawings/renders/render_03_bottom_ortho.jpg" alt="Vista Ortogonale Inferiore" onclick="zoom(this)">
+          <div class="media-cap"><strong>03 · Vista Ortogonale Inferiore</strong><p>Guscio blu cobalto, pad dorati ENIG Dock 5V (CN6) con magneti, Bottom Bay 5P, ruotino pivottante e 4 sedi M3.</p></div>
+        </div>
+        <div class="media-card">
+          <img src="05_Visuals_and_Drawings/renders/render_04_cutaway_it.jpg" alt="Spaccato Interno Italiano" onclick="zoom(this)">
+          <div class="media-cap"><strong>04 · Esploso Interno (Etichette in Italiano)</strong><p>Architettura completa: scocca superiore con HMI, PCB ESP32-S3 Rev A.1, LiPo 1S 3000 mAh e motoriduttori 6V con encoder.</p></div>
+        </div>
+        <div class="media-card">
+          <img src="05_Visuals_and_Drawings/renders/render_05_complete_kit.jpg" alt="Kit Completo Laboratorio" onclick="zoom(this)">
+          <div class="media-cap"><strong>05 · Kit Completo da Laboratorio STEM</strong><p>Rover su Dock Magnetica 5V circondato dai 4 moduli: Pinza frontale, Porta-penna plotter, Sensore ToF e Line Follower.</p></div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:24px;">Render di Riferimento Originali (<code>Reference_Renders/</code>)</h3>
+      <div class="gallery-grid" style="margin-top:10px;">
+        <div class="media-card">
+          <img src="Reference_Renders/Gemini_Generated_Image_f048d7b3f24481b7.jpeg" alt="Reference Render 1" onclick="zoom(this)">
+          <div class="media-cap"><strong>Concept Riferimento A</strong><p>Studio estetico originale su dock magnetica con moduli.</p></div>
+        </div>
+        <div class="media-card">
+          <img src="Reference_Renders/Gemini_Generated_Image_f048d7b3f24481b72.jpeg" alt="Reference Render 2" onclick="zoom(this)">
+          <div class="media-cap"><strong>Concept Riferimento B</strong><p>Studio esploso iniziale (sostituito da Render 04 corretto in italiano).</p></div>
+        </div>
+        <div class="media-card">
+          <img src="Reference_Renders/Gemini_Generated_Image_f048d7b3f24481b73.jpeg" alt="Reference Render 3" onclick="zoom(this)">
+          <div class="media-cap"><strong>Concept Riferimento C</strong><p>Ambientazione scolastica STEM con modulo plotter e cassettino.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" class="lightbox" onclick="this.classList.remove('open')">
+  <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+</div>
+
+<footer>
+  Robot Salesiani — Pacchetto Specifiche &amp; Documentazione Tecnica Rev A.1 · Dashboard Offline · Nessun file KiCad/EasyEDA modificato.
+</footer>
+
+<script>
+  function openTab(id, btn) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+  }
+  function zoom(el) {
+    document.getElementById('lightbox-img').src = el.src;
+    document.getElementById('lightbox').classList.add('open');
+  }
+</script>
+</body>
+</html>

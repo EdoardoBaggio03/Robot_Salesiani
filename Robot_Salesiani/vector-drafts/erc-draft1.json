@@ -1,0 +1,2429 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T11:55:53",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR298 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 127.0
+                            },
+                            "uuid": "b4612612-c735-4338-a3f6-0932c97690f6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR299 Pin 1 [3V3, Power input, Line]",
+                            "pos": {
+                                "x": 45.72,
+                                "y": 127.0
+                            },
+                            "uuid": "ef59b4e1-cd0c-40df-92b7-b5529d407428"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG06 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 132.08
+                            },
+                            "uuid": "0cda9a8a-dac1-4b3a-8df9-4d7a4b6a880d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR301 Pin 1 [VM, Power input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 127.0
+                            },
+                            "uuid": "c6cbe0e2-eca2-4f30-af86-9ca6eab11013"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG08 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 132.08
+                            },
+                            "uuid": "e9804405-35e8-4e60-bdfc-b7ac588f29c7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR303 Pin 1 [SYS, Power input, Line]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 127.0
+                            },
+                            "uuid": "30bf4075-9524-421d-8f07-1deafdec0d46"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR304 Pin 1 [EXT, Power input, Line]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 127.0
+                            },
+                            "uuid": "b9aa1e44-40e5-422e-870a-f89085e26673"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR305 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 127.0
+                            },
+                            "uuid": "6c3d8cc4-e9bd-451e-9995-598dd3ff10a8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR299 [3V3]",
+                            "pos": {
+                                "x": 45.72,
+                                "y": 127.0
+                            },
+                            "uuid": "7ab302a2-3cf2-4ca1-95cd-5a72c9049c3c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR300 [5V]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 127.0
+                            },
+                            "uuid": "a2be19fc-5589-401d-8540-bfecff9edc8c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR301 [VM]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 127.0
+                            },
+                            "uuid": "6087bbc9-35d8-4df3-b715-b4719c23e2e4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR302 [BAT]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 127.0
+                            },
+                            "uuid": "03f76132-f288-42f4-829d-36ec900ec59d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR303 [SYS]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 127.0
+                            },
+                            "uuid": "0dced319-bfb2-4912-bf99-9dac13ea76a1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR304 [EXT]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 127.0
+                            },
+                            "uuid": "625273e9-b5ef-4473-a2ac-93416209dab6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR002 [3V3]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 48.26
+                            },
+                            "uuid": "daee17ee-55e5-4826-88a0-90a836bd622a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR003 [3V3]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 57.15
+                            },
+                            "uuid": "bb0adf01-2069-4a18-97d0-b133a0ba335b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR005 [3V3]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 57.15
+                            },
+                            "uuid": "537cc92f-0461-43e4-8ad7-58f5cc42005b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR007 [3V3]",
+                            "pos": {
+                                "x": 210.82,
+                                "y": 57.15
+                            },
+                            "uuid": "baecfbab-ba36-4861-a15e-ffa9ead36b99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR010 [3V3]",
+                            "pos": {
+                                "x": 271.78,
+                                "y": 57.15
+                            },
+                            "uuid": "e57f9865-8680-4eed-aacf-038d0355b12b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo CN6 [Conn_01x02]",
+                            "pos": {
+                                "x": 45.72,
+                                "y": 66.04
+                            },
+                            "uuid": "3a7c4681-8f9d-41d3-865d-21799481a61b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR089 [EXT]",
+                            "pos": {
+                                "x": 59.69,
+                                "y": 121.92
+                            },
+                            "uuid": "f6392bc1-1b20-41d3-beb4-28304ad1c5cc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR117 [SYS]",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 302.26
+                            },
+                            "uuid": "2975ccc1-0f22-49b2-bd6d-fae5e58b6a34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo R59 [Thermistor_NTC]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 190.5
+                            },
+                            "uuid": "295ecfcf-7824-4111-b733-a09852a8a2d4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo U13 [BQ25606RGER]",
+                            "pos": {
+                                "x": 73.66,
+                                "y": 134.62
+                            },
+                            "uuid": "96c2848e-ec2f-43c5-a5b0-6361379bc2a9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo U16 [TPS61023DRLR]",
+                            "pos": {
+                                "x": 73.66,
+                                "y": 299.72
+                            },
+                            "uuid": "cfdae0ae-d97b-4506-9dda-cc77071ca6e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR119 [5V]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 297.18
+                            },
+                            "uuid": "91be89e7-4f6d-4755-9f2f-82271fddc47f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR098 [EXT]",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 121.92
+                            },
+                            "uuid": "3193eada-1e42-49ef-a1db-45d4c414fd00"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR095 [SYS]",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 142.24
+                            },
+                            "uuid": "6d82fdbc-947b-4121-a2c1-2066d46edf1b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR094 [SYS]",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 144.78
+                            },
+                            "uuid": "7f2dc66c-caef-40fa-ae4d-0805ada38b64"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR093 [BAT]",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 147.32
+                            },
+                            "uuid": "ebd2963e-5553-4358-a541-33e8d3b41d1d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR092 [BAT]",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 149.86
+                            },
+                            "uuid": "bb231257-92cc-4a38-ba6b-19e518c2d580"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR082 [EXT]",
+                            "pos": {
+                                "x": 102.87,
+                                "y": 58.42
+                            },
+                            "uuid": "273d0bb7-6f18-4623-9bc6-12d88ae6b80a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR084 [EXT]",
+                            "pos": {
+                                "x": 102.87,
+                                "y": 76.2
+                            },
+                            "uuid": "3471ecff-3384-4fad-a15f-0cf02a0944f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR114 [EXT]",
+                            "pos": {
+                                "x": 115.57,
+                                "y": 203.2
+                            },
+                            "uuid": "7dd6d360-40ad-46e3-9f85-2d1cfc9f5996"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR120 [SYS]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 281.94
+                            },
+                            "uuid": "e488a783-ea68-4bbb-8123-cfc6421fb4b5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR121 [5V]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 302.26
+                            },
+                            "uuid": "d2be4597-9b0e-4254-bec2-abaf47fc227c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo L4 [L]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 281.94
+                            },
+                            "uuid": "e68a0b48-e356-45e3-8945-b4b3556ac5b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR085 [EXT]",
+                            "pos": {
+                                "x": 161.29,
+                                "y": 58.42
+                            },
+                            "uuid": "20c85ce2-6a5e-4f56-b71e-5ebbb15ec2cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR115 [EXT]",
+                            "pos": {
+                                "x": 176.53,
+                                "y": 203.2
+                            },
+                            "uuid": "23811e65-ef1a-414c-89db-5a36a427c184"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR123 [SYS]",
+                            "pos": {
+                                "x": 186.69,
+                                "y": 281.94
+                            },
+                            "uuid": "11c5925f-c493-49c0-b460-2e9572579676"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR125 [SYS]",
+                            "pos": {
+                                "x": 186.69,
+                                "y": 299.72
+                            },
+                            "uuid": "fb0af0cd-063b-456d-b356-19e584a59d77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR087 [BAT]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 66.04
+                            },
+                            "uuid": "ce3d8c0c-37b9-4fd2-8876-aef7faa09c95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR107 [SYS]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 134.62
+                            },
+                            "uuid": "37ba8680-a9db-4b0f-bd45-416b9c1038c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR109 [SYS]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 152.4
+                            },
+                            "uuid": "1e21ece6-b5e2-405c-8a8c-5acabeb7c248"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR111 [BAT]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 170.18
+                            },
+                            "uuid": "6e2b4a5c-20fd-4059-9052-b7dd7bc22812"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR116 [3V3]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 190.5
+                            },
+                            "uuid": "50be7bc8-2e92-4879-bb82-eea0597bbc1f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo L3 [L]",
+                            "pos": {
+                                "x": 238.76,
+                                "y": 116.84
+                            },
+                            "uuid": "c8be3f25-6772-4172-867c-7780c9908b0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR106 [SYS]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 116.84
+                            },
+                            "uuid": "cbf03bc3-8d64-455f-a817-160b2cba3c76"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR127 [5V]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 281.94
+                            },
+                            "uuid": "08f982b2-65ad-4856-89e6-619336f0870a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR129 [5V]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 299.72
+                            },
+                            "uuid": "d23cd156-a956-4dd2-8fc2-f05f10ff456e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR131 [5V]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 317.5
+                            },
+                            "uuid": "9206dcc4-1915-4f73-82e6-1b48f9b3f2c8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR133 [5V]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 335.28
+                            },
+                            "uuid": "d809ddb7-ee49-4660-9055-fb65ce8b94ad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR038 [5V]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 170.18
+                            },
+                            "uuid": "597ff4ec-9613-4f44-892a-c13e76940823"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR039 [5V]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 172.72
+                            },
+                            "uuid": "c041c4d2-4cd9-4872-931b-b0e238b32eac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR051 [BAT]",
+                            "pos": {
+                                "x": 355.6,
+                                "y": 328.93
+                            },
+                            "uuid": "153a0dc8-eeb3-4b02-b04f-4adc008ecbaf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR031 [BAT]",
+                            "pos": {
+                                "x": 367.03,
+                                "y": 104.14
+                            },
+                            "uuid": "8ea9a7cd-6147-4717-9172-4d8518c24091"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR032 [EXT]",
+                            "pos": {
+                                "x": 367.03,
+                                "y": 121.92
+                            },
+                            "uuid": "87a68d7c-4fa2-4600-821b-4f241db60010"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo U15 [TPS61088RHLR]",
+                            "pos": {
+                                "x": 373.38,
+                                "y": 320.04
+                            },
+                            "uuid": "08621401-c91e-43af-a5fb-1fc027669197"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo U15 [TPS61088RHLR]",
+                            "pos": {
+                                "x": 373.38,
+                                "y": 320.04
+                            },
+                            "uuid": "08621401-c91e-43af-a5fb-1fc027669197"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR056 [VM]",
+                            "pos": {
+                                "x": 391.16,
+                                "y": 318.77
+                            },
+                            "uuid": "f9f359d4-891c-483c-8fdb-18609c33393d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR055 [VM]",
+                            "pos": {
+                                "x": 391.16,
+                                "y": 321.31
+                            },
+                            "uuid": "449d285b-8ad9-4e1c-9156-c27c77b9556a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR054 [VM]",
+                            "pos": {
+                                "x": 391.16,
+                                "y": 323.85
+                            },
+                            "uuid": "2bbf44e8-49ea-4fca-8478-c7216fd2ef7f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR040 [5V]",
+                            "pos": {
+                                "x": 410.21,
+                                "y": 157.48
+                            },
+                            "uuid": "318b36ef-c4a9-4b6f-ab43-8a45119e61e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR042 [5V]",
+                            "pos": {
+                                "x": 410.21,
+                                "y": 175.26
+                            },
+                            "uuid": "eecc0d89-6ef7-404f-98b4-4c09e70e9720"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR059 [BAT]",
+                            "pos": {
+                                "x": 440.69,
+                                "y": 274.32
+                            },
+                            "uuid": "2b5353a6-fb49-4dcd-8821-925d7585b2bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo L1 [L]",
+                            "pos": {
+                                "x": 462.28,
+                                "y": 172.72
+                            },
+                            "uuid": "00bb7a3b-12de-45a5-8867-6b5c0f786ead"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR044 [3V3]",
+                            "pos": {
+                                "x": 468.63,
+                                "y": 172.72
+                            },
+                            "uuid": "24b3e09b-a393-40cd-ab3f-4c4210132331"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR065 [VM]",
+                            "pos": {
+                                "x": 504.19,
+                                "y": 332.74
+                            },
+                            "uuid": "37a96115-ae88-4d4f-97b6-d78331f4545f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR029 [EXT]",
+                            "pos": {
+                                "x": 506.73,
+                                "y": 73.66
+                            },
+                            "uuid": "3ff6700e-facd-41a0-ac1e-367c99e45785"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR045 [3V3]",
+                            "pos": {
+                                "x": 509.27,
+                                "y": 157.48
+                            },
+                            "uuid": "81955ae2-46f4-407b-a3b1-f68697801b62"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR035 [EXT]",
+                            "pos": {
+                                "x": 558.8,
+                                "y": 114.3
+                            },
+                            "uuid": "83a3861e-4ff9-4da6-804a-645c1c608bfc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR047 [3V3]",
+                            "pos": {
+                                "x": 560.07,
+                                "y": 157.48
+                            },
+                            "uuid": "a686a5d0-37ce-4dc5-8afa-47152daa2fc9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR049 [3V3]",
+                            "pos": {
+                                "x": 560.07,
+                                "y": 175.26
+                            },
+                            "uuid": "28ab1ee7-4751-45d0-ab9a-15d03432e484"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR067 [BAT]",
+                            "pos": {
+                                "x": 565.15,
+                                "y": 274.32
+                            },
+                            "uuid": "4e44c890-9487-4f95-8bd7-bb35be47160a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR069 [BAT]",
+                            "pos": {
+                                "x": 565.15,
+                                "y": 292.1
+                            },
+                            "uuid": "c5eb79b4-9252-470e-84f7-15a1010392ca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR071 [BAT]",
+                            "pos": {
+                                "x": 565.15,
+                                "y": 309.88
+                            },
+                            "uuid": "45db507b-a20b-4cab-9a33-69e09ced2385"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR073 [VM]",
+                            "pos": {
+                                "x": 565.15,
+                                "y": 327.66
+                            },
+                            "uuid": "f25917a3-4e62-4317-b26a-2f6a4cb147e4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR075 [VM]",
+                            "pos": {
+                                "x": 565.15,
+                                "y": 345.44
+                            },
+                            "uuid": "c0f8d7ab-42d8-4d89-9c85-78c9cb89442c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR077 [VM]",
+                            "pos": {
+                                "x": 565.15,
+                                "y": 363.22
+                            },
+                            "uuid": "f19239a1-3d93-4d75-a84b-b0a13fe91db5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR079 [VM]",
+                            "pos": {
+                                "x": 565.15,
+                                "y": 381.0
+                            },
+                            "uuid": "ad29a213-088a-4235-8a4c-d195ba464c9d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo SW7 [SW_SPDT_MSK12C02]",
+                            "pos": {
+                                "x": 566.42,
+                                "y": 60.96
+                            },
+                            "uuid": "2f661a23-fb83-4758-8079-f56099fde17a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR020 [BAT]",
+                            "pos": {
+                                "x": 670.56,
+                                "y": 63.5
+                            },
+                            "uuid": "87e0c341-490d-40c7-a44d-b4d8660c2636"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR021 [BAT]",
+                            "pos": {
+                                "x": 670.56,
+                                "y": 66.04
+                            },
+                            "uuid": "b1e14dae-7ad4-47bc-ad4e-981856ae4ed1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo U3 [MAX17048G+T10]",
+                            "pos": {
+                                "x": 685.8,
+                                "y": 63.5
+                            },
+                            "uuid": "cbf61586-1b36-4c4d-a174-02b0184a91f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR025 [BAT]",
+                            "pos": {
+                                "x": 737.87,
+                                "y": 63.5
+                            },
+                            "uuid": "9ac8d90d-7733-450c-928c-106f1fb61f6a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR138 [VM]",
+                            "pos": {
+                                "x": 36.83,
+                                "y": 86.36
+                            },
+                            "uuid": "e22afe22-0b5e-48ee-9b6b-23d6d6f33098"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo U8 [DRV8873HPWPR]",
+                            "pos": {
+                                "x": 53.34,
+                                "y": 71.12
+                            },
+                            "uuid": "164e72e9-9a8f-45a6-9b32-d1f2b857e93f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR141 [VM]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 68.58
+                            },
+                            "uuid": "6bd122b0-6e6b-4b87-85cd-f7d8b81903be"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR159 [3V3]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 144.78
+                            },
+                            "uuid": "6ce390e0-a6be-4328-a3c1-7b33a0b6d44f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR161 [3V3]",
+                            "pos": {
+                                "x": 105.41,
+                                "y": 172.72
+                            },
+                            "uuid": "081da046-cbc1-46a6-ad27-314504085cc8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR145 [VM]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 83.82
+                            },
+                            "uuid": "1686e73f-ceeb-4257-915a-3761cafbebd6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR147 [VM]",
+                            "pos": {
+                                "x": 156.21,
+                                "y": 50.8
+                            },
+                            "uuid": "2efdc04f-473d-49bf-957a-8a355c7ff1d1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR149 [VM]",
+                            "pos": {
+                                "x": 156.21,
+                                "y": 66.04
+                            },
+                            "uuid": "d40e5e06-4487-4ba8-b7c1-0ed6508fa674"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR151 [VM]",
+                            "pos": {
+                                "x": 156.21,
+                                "y": 83.82
+                            },
+                            "uuid": "4ad4b6cf-26cc-4941-94b4-110725b56ad7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR153 [VM]",
+                            "pos": {
+                                "x": 156.21,
+                                "y": 99.06
+                            },
+                            "uuid": "236a64dc-52e9-400e-a5c7-36c8af95c741"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR163 [3V3]",
+                            "pos": {
+                                "x": 171.45,
+                                "y": 132.08
+                            },
+                            "uuid": "b5f149b0-6026-4c92-9445-35fc8ffec6c9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR165 [3V3]",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 132.08
+                            },
+                            "uuid": "d2ded4eb-0d6a-4617-a65d-105e991cc4ad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR203 [VM]",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 53.34
+                            },
+                            "uuid": "93efc437-0d5c-4328-b8dc-51266d597798"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR199 [VM]",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 86.36
+                            },
+                            "uuid": "ba8f694e-0813-4186-844c-266d9e6ac6af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR170 [VM]",
+                            "pos": {
+                                "x": 311.15,
+                                "y": 86.36
+                            },
+                            "uuid": "78f8b618-3f75-4d6e-ba77-b374e5b1ee49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo U9 [DRV8873HPWPR]",
+                            "pos": {
+                                "x": 327.66,
+                                "y": 71.12
+                            },
+                            "uuid": "0e03ac78-102e-48e4-8004-06915d20343c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR173 [VM]",
+                            "pos": {
+                                "x": 344.17,
+                                "y": 68.58
+                            },
+                            "uuid": "88010fee-0425-4813-a36d-0ad435e533af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR191 [3V3]",
+                            "pos": {
+                                "x": 378.46,
+                                "y": 144.78
+                            },
+                            "uuid": "7395bd73-e68d-4f6a-88c6-d583a59f0382"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR193 [3V3]",
+                            "pos": {
+                                "x": 379.73,
+                                "y": 172.72
+                            },
+                            "uuid": "a55afe77-ea43-4f50-84e7-b5238f3810d4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR177 [VM]",
+                            "pos": {
+                                "x": 392.43,
+                                "y": 83.82
+                            },
+                            "uuid": "2bf82fca-27c2-4559-b887-a34ea18ec224"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR179 [VM]",
+                            "pos": {
+                                "x": 427.99,
+                                "y": 50.8
+                            },
+                            "uuid": "5fd18e59-c26d-4a55-9ed5-23fb3bfd0c89"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR181 [VM]",
+                            "pos": {
+                                "x": 427.99,
+                                "y": 66.04
+                            },
+                            "uuid": "4eac7e6f-e767-4ab3-8f65-95efb083c390"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR183 [VM]",
+                            "pos": {
+                                "x": 427.99,
+                                "y": 83.82
+                            },
+                            "uuid": "df45a40f-a384-4724-84ee-7d5088b6da0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR185 [VM]",
+                            "pos": {
+                                "x": 427.99,
+                                "y": 99.06
+                            },
+                            "uuid": "ed9e126d-d815-46fd-8c7d-1e87639ae406"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR195 [3V3]",
+                            "pos": {
+                                "x": 443.23,
+                                "y": 132.08
+                            },
+                            "uuid": "e99d3f6b-c980-4cd2-a15c-33729131394f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR197 [3V3]",
+                            "pos": {
+                                "x": 499.11,
+                                "y": 132.08
+                            },
+                            "uuid": "ff0325ad-d3cc-44fd-b1f0-bbb6808ee179"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR201 [VM]",
+                            "pos": {
+                                "x": 524.51,
+                                "y": 86.36
+                            },
+                            "uuid": "36c57a31-7940-4eb5-ab9f-3231b803b3f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR274 [3V3]",
+                            "pos": {
+                                "x": 36.83,
+                                "y": 340.36
+                            },
+                            "uuid": "899a0242-a26d-4cb7-9533-b290b79c0ddf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR254 [5V]",
+                            "pos": {
+                                "x": 43.18,
+                                "y": 246.38
+                            },
+                            "uuid": "d926e8a5-e3d7-4bac-b78c-2e31e1e9cf36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR260 [5V]",
+                            "pos": {
+                                "x": 44.45,
+                                "y": 304.8
+                            },
+                            "uuid": "8886990c-98da-4b06-8c21-e5bb186c09bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR259 [5V]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 276.86
+                            },
+                            "uuid": "b38c6b85-905f-4679-8b06-e5bbb33f7cf0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR209 [3V3]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 53.34
+                            },
+                            "uuid": "d839e5e5-4f8e-422e-bb57-56d3069238c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR255 [5V]",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 259.08
+                            },
+                            "uuid": "96fcf5a7-8e96-4dcc-8cc3-1285d0757179"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR210 [3V3]",
+                            "pos": {
+                                "x": 105.41,
+                                "y": 58.42
+                            },
+                            "uuid": "4b257038-a0e9-481d-82bc-250163913e00"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR212 [3V3]",
+                            "pos": {
+                                "x": 105.41,
+                                "y": 73.66
+                            },
+                            "uuid": "8fe4b1a6-b100-4fe0-8e5a-d0154b76988e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR213 [3V3]",
+                            "pos": {
+                                "x": 105.41,
+                                "y": 88.9
+                            },
+                            "uuid": "f20ce80e-b85f-4508-8c96-f0d8915b990e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR264 [5V]",
+                            "pos": {
+                                "x": 105.41,
+                                "y": 304.8
+                            },
+                            "uuid": "714e6910-d203-434a-90b4-3b5d59f79273"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR263 [5V]",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 276.86
+                            },
+                            "uuid": "4b182aa8-1871-4d61-b8ec-23c0e2d5f853"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR214 [3V3]",
+                            "pos": {
+                                "x": 158.75,
+                                "y": 58.42
+                            },
+                            "uuid": "821e0d46-b144-4222-aa6c-56339fedc672"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR215 [3V3]",
+                            "pos": {
+                                "x": 158.75,
+                                "y": 73.66
+                            },
+                            "uuid": "088eb657-5798-4073-b38d-9d17d63a2cd9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR216 [3V3]",
+                            "pos": {
+                                "x": 158.75,
+                                "y": 88.9
+                            },
+                            "uuid": "8823eef2-6bea-4b61-aeb5-e11eae107873"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR226 [3V3]",
+                            "pos": {
+                                "x": 165.1,
+                                "y": 160.02
+                            },
+                            "uuid": "951db3e1-4585-438f-abf1-805826558c7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR268 [5V]",
+                            "pos": {
+                                "x": 168.91,
+                                "y": 304.8
+                            },
+                            "uuid": "398f9ec9-f3cb-4278-91c1-3e9bb88b3780"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR267 [5V]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 276.86
+                            },
+                            "uuid": "b60d4d90-5d03-49d1-ac93-273f170b84ed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR223 [3V3]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 134.62
+                            },
+                            "uuid": "74e6050d-3761-4af4-90ed-ca5b67b4ffa6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR225 [3V3]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 134.62
+                            },
+                            "uuid": "acdfb461-485c-45c7-bd8e-7859031e2bbc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR272 [5V]",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 304.8
+                            },
+                            "uuid": "640f09f3-644f-454d-abc1-1315bafbab54"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR227 [3V3]",
+                            "pos": {
+                                "x": 234.95,
+                                "y": 142.24
+                            },
+                            "uuid": "dbff0671-432b-4e04-8fec-e1d1f247a774"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR229 [3V3]",
+                            "pos": {
+                                "x": 234.95,
+                                "y": 160.02
+                            },
+                            "uuid": "7bc48cff-c5c3-42f2-9dc3-9b59ced5cfc1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR271 [5V]",
+                            "pos": {
+                                "x": 236.22,
+                                "y": 276.86
+                            },
+                            "uuid": "2f427506-f850-4a85-88f8-80d63dc450c5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR244 [3V3]",
+                            "pos": {
+                                "x": 317.5,
+                                "y": 142.24
+                            },
+                            "uuid": "f1c227e3-ae0a-44e1-af76-36a11d788f47"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR232 [5V]",
+                            "pos": {
+                                "x": 327.66,
+                                "y": 53.34
+                            },
+                            "uuid": "43e2b9f3-ed3f-403c-94dd-bb5654d48822"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR246 [3V3]",
+                            "pos": {
+                                "x": 372.11,
+                                "y": 142.24
+                            },
+                            "uuid": "307d860b-efd3-42a0-8eed-70e35c039200"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR248 [3V3]",
+                            "pos": {
+                                "x": 372.11,
+                                "y": 157.48
+                            },
+                            "uuid": "ad405135-ffc4-464b-8251-807f97e2ff13"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR234 [5V]",
+                            "pos": {
+                                "x": 377.19,
+                                "y": 58.42
+                            },
+                            "uuid": "a849ce06-40b8-42d3-b707-9ee6226c3918"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR236 [5V]",
+                            "pos": {
+                                "x": 377.19,
+                                "y": 76.2
+                            },
+                            "uuid": "c54e1a03-50fe-4955-9445-9793d00cc6eb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR240 [3V3]",
+                            "pos": {
+                                "x": 480.06,
+                                "y": 50.8
+                            },
+                            "uuid": "4123f4fd-d2c5-4b10-ab71-ed7a2ed50f2e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR241 [3V3]",
+                            "pos": {
+                                "x": 516.89,
+                                "y": 55.88
+                            },
+                            "uuid": "c719fa85-6156-4a9b-8a2f-18c987b853a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR280 [3V3]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 55.88
+                            },
+                            "uuid": "6e549d2e-ac66-424d-a32f-ed32c0d1cd7b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR281 [5V]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 60.96
+                            },
+                            "uuid": "0cd75954-89dc-4fa2-a148-722b29a1b4aa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR286 [3V3]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 109.22
+                            },
+                            "uuid": "e7f9da51-1e20-44c6-9959-09ebee6c3f67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR287 [5V]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 114.3
+                            },
+                            "uuid": "53e085d6-621d-4505-a190-f432e730bf3f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR292 [3V3]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 160.02
+                            },
+                            "uuid": "de74271f-0a9f-4d58-9773-9d3cfaa285e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR293 [5V]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 165.1
+                            },
+                            "uuid": "baed9748-aba6-4cce-82fb-17b434346c36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR283 [3V3]",
+                            "pos": {
+                                "x": 351.79,
+                                "y": 58.42
+                            },
+                            "uuid": "d007d6f1-95b8-4aea-be4d-5365589e4d39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR289 [3V3]",
+                            "pos": {
+                                "x": 351.79,
+                                "y": 111.76
+                            },
+                            "uuid": "f799230b-6535-44bb-b704-1a1f8c305043"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configurazione corrente non include la libreria di simboli 'Robot_Salesiani_LCSC'",
+                    "items": [
+                        {
+                            "description": "Simbolo #PWR295 [3V3]",
+                            "pos": {
+                                "x": 351.79,
+                                "y": 162.56
+                            },
+                            "uuid": "1d8aafc9-1e4e-4662-b0b1-ada4bdb9cf83"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        },
+        {
+            "path": "/01_MCU_USB/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/6e500d96-74f0-4da3-9657-3acd36b9eaa1",
+            "violations": []
+        },
+        {
+            "path": "/02_Power_Charger/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/c746105c-8d73-4303-ad21-e67a6be286a9",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U15 Pin 1 [VCC, Power input, Line]",
+                            "pos": {
+                                "x": 368.3,
+                                "y": 295.91
+                            },
+                            "uuid": "623fb419-9838-4003-9bea-f85d6fe131e6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/03_Motors_Encoders/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/6fc4d2e7-5361-41a5-91c4-ed34e6818cba",
+            "violations": []
+        },
+        {
+            "path": "/04_HMI_Audio_IMU/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/9327f6a4-19d7-4ae0-a73c-3551a38f3d6b",
+            "violations": [
+                {
+                    "description": "I pin di tipo Bidirectional e Power output sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [SDO/SA0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 144.78
+                            },
+                            "uuid": "02e96bee-3a8d-4556-ad6c-05f1a8d3d93c"
+                        },
+                        {
+                            "description": "Symbol #FLG04 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 132.08
+                            },
+                            "uuid": "b7848322-7301-421d-9aea-bd9ec0180e6e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "I pin di tipo Bidirectional e Power output sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 2 [SDX, Bidirectional, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 147.32
+                            },
+                            "uuid": "97923f88-4218-49df-84bc-a4ccbd03ca1c"
+                        },
+                        {
+                            "description": "Symbol #FLG04 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 132.08
+                            },
+                            "uuid": "b7848322-7301-421d-9aea-bd9ec0180e6e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "I pin di tipo Unspecified e Power input sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 81.28
+                            },
+                            "uuid": "dc0e2803-e3f4-4441-beda-e34b5e5c836c"
+                        },
+                        {
+                            "description": "Symbol #PWR233 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 83.82
+                            },
+                            "uuid": "496a721e-19ec-486e-b268-5d419e49e9e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/05_Expansion_Bays/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/c1e94fa7-d7da-43bf-aba3-48bd01a1d798",
+            "violations": []
+        }
+    ],
+    "source": "Robot_Salesiani-revA1-draft1.kicad_sch"
+}

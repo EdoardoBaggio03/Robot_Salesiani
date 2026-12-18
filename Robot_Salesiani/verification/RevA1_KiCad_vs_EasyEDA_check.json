@@ -1,0 +1,82 @@
+{
+ "erc": {
+  "warning:pin_to_pin": 3
+ },
+ "ercWarnings": [
+  {
+   "type": "pin_to_pin",
+   "what": "I pin di tipo Bidirectional e Power output sono connessi",
+   "items": [
+    "Symbol U4 Pin 1 [SDO/SA0, Bidirectional, Line]",
+    "Symbol #FLG04 Pin 1 [Power output, Line]"
+   ]
+  },
+  {
+   "type": "pin_to_pin",
+   "what": "I pin di tipo Bidirectional e Power output sono connessi",
+   "items": [
+    "Symbol U4 Pin 2 [SDX, Bidirectional, Line]",
+    "Symbol #FLG04 Pin 1 [Power output, Line]"
+   ]
+  },
+  {
+   "type": "pin_to_pin",
+   "what": "I pin di tipo Unspecified e Power input sono connessi",
+   "items": [
+    "Symbol U5 Pin 17 [PAD, Unspecified, Line]",
+    "Symbol #PWR233 Pin 1 [Power input, Line]"
+   ]
+  }
+ ],
+ "netlist": {
+  "kicadNets": 156,
+  "namedRevA1": 126,
+  "namedMismatch": {},
+  "extraNamed": [],
+  "ncMatch": true,
+  "components": 211,
+  "fieldProblems": [],
+  "missingFootprint": []
+ },
+ "footprintsVerifiedAgainstLCSC": {
+  "C111212": "Package_TO_SOT_SMD:SOT-23-6",
+  "C131334": "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+  "C131337": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+  "C146125": "Robot_Salesiani_LCSC:DockPads_2P_P2.54mm_XH2.54-2AB_SMD",
+  "C160315": "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical",
+  "C163217": "Package_TO_SOT_SMD:SOT-563",
+  "C165948": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+  "C18197910": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+  "C20617903": "Package_TO_SOT_SMD:SOT-23-5",
+  "C20917": "Package_TO_SOT_SMD:SOT-23",
+  "C2150604": "Package_SO:HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.2x5mm",
+  "C224024": "Diode_SMD:D_SMB",
+  "C22452": "Diode_SMD:D_SMA",
+  "C2286": "LED_SMD:LED_0603_1608Metric",
+  "C2288": "LED_SMD:LED_0603_1608Metric",
+  "C25744": "Resistor_SMD:R_0402_1005Metric",
+  "C2682616": "Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm",
+  "C2894928": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+  "C2913202": "RF_Module:ESP32-S3-WROOM-1",
+  "C374063": "Package_DFN_QFN:Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm",
+  "C431540": "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02",
+  "C45783": "Capacitor_SMD:C_0805_2012Metric",
+  "C473423": "Capacitor_SMD:CP_Elec_6.3x7.7",
+  "C5149201": "LED_SMD:LED_SK6812MINI-E_PLCC4_3.2x2.8mm_P1.6mm",
+  "C5156435": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+  "C5349664": "Robot_Salesiani_LCSC:L_Cyntec_APH0420_4.4x4.2mm",
+  "C5349665": "Robot_Salesiani_LCSC:L_Cyntec_APH0420_4.4x4.0mm",
+  "C5439718": "Robot_Salesiani_LCSC:NTC_THT_Bead2.8mm_P2.54mm",
+  "C5656610": "Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm",
+  "C60474": "Capacitor_SMD:C_0402_1005Metric",
+  "C6609502": "Inductor_SMD:L_Coilcraft_XAL7070-XXX",
+  "C720477": "Button_Switch_SMD:SW_SPST_TS-1088-xR020",
+  "C7519": "Package_TO_SOT_SMD:SOT-23-6",
+  "C75464": "Fuse:Fuse_1206_3216Metric",
+  "C783615": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+  "C87357": "Robot_Salesiani_LCSC:TI_RHL0020A_VQFN-20_3.5x4.5mm_P0.5mm_TPS61088",
+  "C910544": "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm",
+  "C919459": "Package_TO_SOT_SMD:SOT-563",
+  "C967633": "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+ }
+}

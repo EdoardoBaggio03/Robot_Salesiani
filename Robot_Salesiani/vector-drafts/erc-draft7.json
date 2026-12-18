@@ -1,0 +1,132 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T12:00:52",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3",
+            "violations": []
+        },
+        {
+            "path": "/01_MCU_USB/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/6e500d96-74f0-4da3-9657-3acd36b9eaa1",
+            "violations": []
+        },
+        {
+            "path": "/02_Power_Charger/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/c746105c-8d73-4303-ad21-e67a6be286a9",
+            "violations": []
+        },
+        {
+            "path": "/03_Motors_Encoders/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/6fc4d2e7-5361-41a5-91c4-ed34e6818cba",
+            "violations": []
+        },
+        {
+            "path": "/04_HMI_Audio_IMU/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/9327f6a4-19d7-4ae0-a73c-3551a38f3d6b",
+            "violations": [
+                {
+                    "description": "I pin di tipo Bidirectional e Power output sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [SDO/SA0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 144.78
+                            },
+                            "uuid": "157824af-02df-4651-ab18-653d9de13831"
+                        },
+                        {
+                            "description": "Symbol #FLG04 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 109.22
+                            },
+                            "uuid": "f530b19a-3d68-4f45-817e-fd56cfb36e9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "I pin di tipo Bidirectional e Power output sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 2 [SDX, Bidirectional, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 147.32
+                            },
+                            "uuid": "26969118-bc92-4ba4-8c4c-c63605528891"
+                        },
+                        {
+                            "description": "Symbol #FLG04 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 109.22
+                            },
+                            "uuid": "f530b19a-3d68-4f45-817e-fd56cfb36e9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "I pin di tipo Unspecified e Power input sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 81.28
+                            },
+                            "uuid": "2e9ed841-c5c5-473e-a4a8-a9d7148d0610"
+                        },
+                        {
+                            "description": "Symbol #PWR233 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 83.82
+                            },
+                            "uuid": "3d3729f5-d1da-4e6f-a800-293139928d84"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/05_Expansion_Bays/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/c1e94fa7-d7da-43bf-aba3-48bd01a1d798",
+            "violations": []
+        }
+    ],
+    "source": "Robot_Salesiani-revA1-draft7.kicad_sch"
+}

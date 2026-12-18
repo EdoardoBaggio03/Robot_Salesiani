@@ -1,0 +1,813 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c419b90a-c2a3-454e-9cd3-81d89fda9ae3")
+	(paper "A3")
+	(title_block
+		(title "Robot Salesiani - Rev A.1 - ESP32-S3 educational robot main board")
+		(date "2026-12-18")
+		(rev "A.1")
+		(company "Robot Salesiani")
+		(comment 1 "Single source of truth: EasyEDA ROBOT SALES Rev A.1 (Untitled project folder exports)")
+		(comment 2 "Inter-sheet nets use global labels; rails use power symbols; PWR_FLAGs sit on each rail in its home sheet")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "JST-VH 10 A battery"
+		(exclude_from_sim no)
+		(at 102.87 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0610e722-68fd-4189-bb0a-455e87210adc")
+	)
+	(text "IPROPI sense, SMBJ7.0A, 2x220 uF"
+		(exclude_from_sim no)
+		(at 179.07 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "08855296-2952-4b51-94a8-017d9450e559")
+	)
+	(text "USB-C + USBLC6-2SC6"
+		(exclude_from_sim no)
+		(at 26.67 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09ba05b2-9b6e-48d7-8d66-916359dcf4c3")
+	)
+	(text "RESET / BOOT"
+		(exclude_from_sim no)
+		(at 26.67 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "13ca7a01-14b2-4150-9863-3d6b0ee41d32")
+	)
+	(text "Display SPI, MAX98357A, ICS-43434"
+		(exclude_from_sim no)
+		(at 255.27 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a38d475-7882-4a8d-96c1-6cf1f2190347")
+	)
+	(text "VSEL jumper + 500 mA PPTC"
+		(exclude_from_sim no)
+		(at 331.47 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c4dc27f-7db2-46b1-9a91-d61bddd03a41")
+	)
+	(text "74AHCT1G125 + 4x SK6812, keys"
+		(exclude_from_sim no)
+		(at 255.27 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39ff470f-acc5-43cb-8b8e-8ec740db7c85")
+	)
+	(text "Motor + encoder connectors"
+		(exclude_from_sim no)
+		(at 179.07 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3de15fbe-4ed8-4d17-8d0c-d7f13b779b2b")
+	)
+	(text "Every fitted symbol carries LCSC, MPN and Manufacturer fields (JLCPCB BOM/CPL). CN6 dock lands are DNP."
+		(exclude_from_sim no)
+		(at 25.4 121.92 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "45dd27da-ad9f-4a04-9f0b-61af1335cbf1")
+	)
+	(text "2x DRV8873 (PH/EN)"
+		(exclude_from_sim no)
+		(at 179.07 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4614aa9f-e843-47e8-a5b5-bf3323c5ab59")
+	)
+	(text "ROBOT SALESIANI  -  Rev A.1  -  hierarchical schematic"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a43f73c-1cbf-44d7-afe4-d186015f74e8")
+	)
+	(text "MAX17048, lockout, 3 rails"
+		(exclude_from_sim no)
+		(at 102.87 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a9bb418-0b22-4699-ae73-370f3c79ec7d")
+	)
+	(text "GPIO: see Robot_Salesiani_RevA1_GPIO_BOM.xlsx. GPIO3/35/36/37/45/46 are no-connect; GPIO42 = DISP_DC, GPIO44 = DISP_CS."
+		(exclude_from_sim no)
+		(at 25.4 127 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "669598e1-e9a2-4fce-8585-3d75480857e8")
+	)
+	(text "Sheets: 01 MCU + USB-C  |  02 Power  |  03 Motors + encoders  |  04 HMI, audio, IMU  |  05 Expansion bays"
+		(exclude_from_sim no)
+		(at 25.4 116.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "7113da2d-622f-46f0-a79e-cc4adcf1b5d3")
+	)
+	(text "ESP32-S3-WROOM-1-N16R8"
+		(exclude_from_sim no)
+		(at 26.67 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7846108e-765d-4556-8c5d-358d2ca9a83e")
+	)
+	(text "TCA9534, LSM6DS3TR-C"
+		(exclude_from_sim no)
+		(at 255.27 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "791ce9a1-25af-4209-8e84-16d49aca8621")
+	)
+	(text "BQ25606 1.49 A + NTC + LEDs"
+		(exclude_from_sim no)
+		(at 102.87 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "85a0a4df-b420-41ae-96ef-561a4b7205e3")
+	)
+	(text "100R + USBLC6-4SC6"
+		(exclude_from_sim no)
+		(at 331.47 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5647255-8c9e-41c9-9227-1a7924c49316")
+	)
+	(text "3x 5-pin pogo bays"
+		(exclude_from_sim no)
+		(at 331.47 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff097250-aa55-4ca3-b22b-8b1c7652a45c")
+	)
+	(sheet
+		(at 25.4 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e500d96-74f0-4da3-9657-3acd36b9eaa1")
+		(property "Sheetname" "01_MCU_USB"
+			(at 25.4 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_MCU_USB.kicad_sch"
+			(at 25.4 69.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6fc4d2e7-5361-41a5-91c4-ed34e6818cba")
+		(property "Sheetname" "03_Motors_Encoders"
+			(at 177.8 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Motors_Encoders.kicad_sch"
+			(at 177.8 69.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9327f6a4-19d7-4ae0-a73c-3551a38f3d6b")
+		(property "Sheetname" "04_HMI_Audio_IMU"
+			(at 254 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_HMI_Audio_IMU.kicad_sch"
+			(at 254 69.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 330.2 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c1e94fa7-d7da-43bf-aba3-48bd01a1d798")
+		(property "Sheetname" "05_Expansion_Bays"
+			(at 330.2 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_Expansion_Bays.kicad_sch"
+			(at 330.2 69.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 38.1)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c746105c-8d73-4303-ad21-e67a6be286a9")
+		(property "Sheetname" "02_Power_Charger"
+			(at 101.6 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_Power_Charger.kicad_sch"
+			(at 101.6 69.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 215.9 132.08 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b9ea3c99-bbc6-49a7-b721-cbd6da38e8ca")
+		(property "Reference" "MH1"
+			(at 215.9 127.0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 NPTH 3.2mm"
+			(at 215.9 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 215.9 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 215.9 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 215.9 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(reference "MH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 231.14 132.08 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f8664f3-7d12-44c6-b371-5f4ec2a8f4a3")
+		(property "Reference" "MH2"
+			(at 231.14 127.0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 NPTH 3.2mm"
+			(at 231.14 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 231.14 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 231.14 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 231.14 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(reference "MH2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 246.38 132.08 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "304cd107-ae48-45f7-a039-b30c2b1f70c8")
+		(property "Reference" "MH3"
+			(at 246.38 127.0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 NPTH 3.2mm"
+			(at 246.38 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 246.38 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 246.38 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 246.38 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(reference "MH3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 261.62 132.08 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "a656f942-398a-4a31-ac65-f6a6218f7191")
+		(property "Reference" "MH4"
+			(at 261.62 127.0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 NPTH 3.2mm"
+			(at 261.62 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 261.62 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 261.62 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 261.62 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project "Robot_Salesiani"
+				(path "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3"
+					(reference "MH4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Mounting holes: 4x M3, 3.2 mm NPTH, 6 mm keepout (board corners)"
+		(exclude_from_sim no)
+		(at 215.9 124.46 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d8d4826-4a71-4cf8-bffe-9ea9d731a017")
+	)
+)

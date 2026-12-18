@@ -1,0 +1,2070 @@
+{
+ "summary": {
+  "parts": 211,
+  "wires": 665,
+  "labels": 635,
+  "open": [],
+  "problems": []
+ },
+ "nets": [
+  "GND: C1.2, C10.2, C11.2, C12.2, C13.2, C14.2, C15.2, C16.2, C17.2, C18.2, C19.2, C2.2, C22.2, C23.2, C24.2, C25.2, C26.2, C27.2, C28.2, C29.2, C3.2, C30.2, C33.2, C34.2, C35.2, C36.2, C37.2, C38.2, C39.2, C4.2, C40.2, C41.2, C42.2, C43.2, C44.2, C45.2, C47.2, C48.2, C49.2, C5.2, C50.2, C51.2, C53.2, C54.2, C55.2, C56.2, C57.2, C58.2, C59.2, C6.2, C60.2, C61.2, C62.2, C63.2, C64.2, C65.2, C66.2, C67.2, C68.2, C69.2, C7.2, C70.2, C71.2, C72.2, C73.2, C76.2, C77.2, C8.2, C9.2, CN3.2, CN5.2, CN6.2, CN7.2, D1.2, D2.2, D3.2, D4.2, D7.2(A), H1.2, H2.1, H3.1, H4.1, LED1.1(GND), LED2.1(GND), LED3.1(GND), LED4.1(GND), Q1.2(S), Q6.2(S), R12.2, R13.2, R14.2, R15.2, R17.2, R19.2, R25.2, R26.2, R27.2, R28.2, R3.2, R34.2, R35.2, R36.2, R37.2, R4.2, R55.2, R56.2, R58.2, R59.2, R60.2, R61.2, R64.2, R66.2, R68.2, R72.2, R77.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.1, SW7.4, U1.1(GND), U1.40(GND), U1.41(GND), U13.17(GND), U13.18(GND), U13.25(EP), U13.6(OTG), U13.9(CE#), U14.2(GND), U15.11(NC), U15.12(NC), U15.20(AGND), U15.21(PGND), U16.4(GND), U2.1(A0), U2.2(A1), U2.3(A2), U2.8(GND), U3.1(CTG), U3.4(GND), U3.6(QSTRT), U3.9(EP), U4.1(SDO/SA0), U4.2(SDx), U4.3(SCx), U4.6(GND), U4.7(GND), U5.11(GND), U5.15(GND), U5.17(EP), U5.3(GND), U6.2(LR), U6.3(GND), U7.1(OE#), U7.3(GND), U8.16(SRC), U8.17(SRC), U8.24(GND), U8.25(EP), U8.3(MODE), U8.5(nITRIP), U8.9(DISABLE), U9.16(SRC), U9.17(SRC), U9.24(GND), U9.25(EP), U9.3(MODE), U9.5(nITRIP), U9.9(DISABLE), USBC1.1(EH), USBC1.2(EH), USBC1.3(EH), USBC1.4(EH), USBC1.A1B12(GND), USBC1.B1A12(GND)",
+  "3V3: C1.1, C10.1, C11.1, C12.1, C2.1, C27.1, C38.1, C4.1, C50.1, C51.1, C6.1, C7.1, CN3.1, CN5.1, H1.1, L1.2, R1.1, R10.1, R11.1, R2.1, R20.1, R30.1, R32.1, R39.1, R41.1, R46.1, R50.1, R54.1, R65.1, R7.1, R75.1, R8.1, R9.1, U1.2(3V3), U10.1, U11.1, U12.1, U2.16(VCC), U4.12(CS), U4.5(VDDIO), U4.8(VDD), U6.5(VDD)",
+  "ESP_EN: C3.1, R1.2, SW1.1, U1.3(EN)",
+  "ISEN_L: C26.1, R29.2, U1.4(IO4)",
+  "ISEN_R: C37.1, R38.2, U1.5(IO5)",
+  "ID_FRONT: R45.1, R46.2, U1.6(IO6)",
+  "ID_TOP: R49.1, R50.2, U1.7(IO7)",
+  "L_PWM: R26.1, U1.8(IO15), U8.7(EN/IN1)",
+  "L_PH: R27.1, U1.9(IO16), U8.8(PH/IN2)",
+  "R_PWM: R35.1, U1.10(IO17), U9.7(EN/IN1)",
+  "R_PH: R36.1, U1.11(IO18), U9.8(PH/IN2)",
+  "ID_BOTTOM: R53.1, R54.2, U1.12(IO8)",
+  "USB_DM: R5.2, U1.13(IO19)",
+  "USB_DP: R6.2, U1.14(IO20)",
+  "U1_15: U1.15(IO3)",
+  "U1_16: U1.16(IO46)",
+  "KEY_ADC: C18.1, R20.2, R21.1, R22.1, R23.1, R24.1, U1.17(IO9)",
+  "LCD_BL: R16.1, U1.18(IO10)",
+  "LCD_MOSI: H1.4, U1.19(IO11)",
+  "LCD_SCK: H1.3, U1.20(IO12)",
+  "IMU_INT: U1.21(IO13), U4.4(INT1)",
+  "RGB_DATA: R19.1, U1.22(IO14), U7.2(A)",
+  "I2S_WS: U1.23(IO21), U5.14(LRCLK), U6.1(WS)",
+  "I2S_BCK: U1.24(IO47), U5.16(BCLK), U6.4(SCK)",
+  "I2S_MIC: R15.1, U1.25(IO48), U6.6(SD)",
+  "U1_26: U1.26(IO45)",
+  "BOOT_N: R2.2, SW2.1, U1.27(IO0)",
+  "U1_28: U1.28(IO35)",
+  "U1_29: U1.29(IO36)",
+  "U1_30: U1.30(IO37)",
+  "ENC_LA: C28.1, R31.2, U1.31(IO38)",
+  "ENC_LB: C29.1, R33.2, U1.32(IO39)",
+  "ENC_RA: C39.1, R40.2, U1.33(IO40)",
+  "ENC_RB: C40.1, R42.2, U1.34(IO41)",
+  "DISP_DC: H1.6, U1.35(IO42)",
+  "DISP_CS: H1.5, R11.2, U1.36(RXD0)",
+  "I2S_SPK: U1.37(TXD0), U5.1(DIN)",
+  "I2C_SCL: R44.1, R48.1, R52.1, R8.2, U1.38(IO2), U2.14(SCL), U3.7(SCL), U4.13(SCL)",
+  "I2C_SDA: R43.1, R47.1, R51.1, R7.2, U1.39(IO1), U2.15(SDA), U3.8(SDA), U4.14(SDA)",
+  "VBUS: D1.5, D5.1(A), USBC1.A4B9(VBUS), USBC1.B4A9(VBUS)",
+  "USBC1_B8: USBC1.B8(SBU2)",
+  "CC1: R3.1, USBC1.A5(CC1)",
+  "USB_N: D1.1, D1.6, R5.1, USBC1.A7(DN1), USBC1.B7(DN2)",
+  "USB_P: D1.3, D1.4, R6.1, USBC1.A6(DP1), USBC1.B6(DP2)",
+  "USBC1_A8: USBC1.A8(SBU1)",
+  "CC2: R4.1, USBC1.B5(CC2)",
+  "L_FLT_N: R9.2, U2.4(P0), U8.2(nFAULT)",
+  "R_FLT_N: R10.2, U2.5(P1), U9.2(nFAULT)",
+  "DISP_RST: H1.7, R12.1, U2.6(P2)",
+  "RUN_REQ: R13.1, R63.1, U2.7(P3)",
+  "AMP_EN: R14.1, U2.9(P4), U5.4(SD_MODE#)",
+  "PG_N: LED6.1(K), R75.2, U13.7(PG#), U2.10(P5)",
+  "U2_11: U2.11(P6)",
+  "U2_12: U2.12(P7)",
+  "U2_13: U2.13(INT#)",
+  "BAT: C5.1, C57.1, C58.1, C59.1, C67.1, CN7.1, D9.1(A), L2.1, U13.13(BAT), U13.14(BAT), U15.9(VIN), U3.2(CELL), U3.3(VDD)",
+  "U3_5: U3.5(ALRT#)",
+  "U4_9: U4.9(INT2)",
+  "U4_10: U4.10(NC)",
+  "U4_11: U4.11(NC)",
+  "U5_2: U5.2(GAIN_SLOT)",
+  "U5_5: U5.5(N.C.)",
+  "U5_6: U5.6(N.C.)",
+  "5V: C13.1, C14.1, C15.1, C16.1, C17.1, C48.1, C49.1, C70.1, C71.1, C72.1, C73.1, C8.1, C9.1, LED1.3(VDD), LED2.3(VDD), LED3.3(VDD), LED4.3(VDD), R76.1, U10.3, U11.3, U12.3, U14.3(VIN), U14.5(EN), U16.6(VOUT), U5.7(VDD), U5.8(VDD), U7.5(VCC)",
+  "SPK_P: CN1.1, U5.9(OUTP)",
+  "SPK_N: CN1.2, U5.10(OUTN)",
+  "U5_12: U5.12(N.C.)",
+  "U5_13: U5.13(N.C.)",
+  "BL_K: H1.8, Q1.3(D)",
+  "BL_GATE: Q1.1(G), R16.2, R17.1",
+  "PIX_BUF: R18.1, U7.4(Y)",
+  "PIX_1: LED1.2(DIN), R18.2",
+  "PIX_2: LED1.4(DOUT), LED2.2(DIN)",
+  "PIX_3: LED2.4(DOUT), LED3.2(DIN)",
+  "PIX_4: LED3.4(DOUT), LED4.2(DIN)",
+  "LED4_4: LED4.4(DOUT)",
+  "K0: R21.2, SW3.1",
+  "K1: R22.2, SW4.1",
+  "K2: R23.2, SW5.1",
+  "K3: R24.2, SW6.1",
+  "L_DV: C19.1, U8.1(DVDD), U8.6(nOL)",
+  "L_SR: R25.1, U8.4(SR)",
+  "L_IM: R28.1, R29.1, U8.10(IPROPI1), U8.12(IPROPI2)",
+  "MOT_EN: Q6.3(D), R63.2, R64.1, U15.2(EN), U8.11(nSLEEP), U9.11(nSLEEP)",
+  "VM: C21.2, C22.1, C23.1, C24.1, C25.1, C32.2, C33.1, C34.1, C35.1, C36.1, C60.1, C61.1, C62.1, C63.1, C76.1, C77.1, D7.1(K), R70.1, U15.14(VOUT), U15.15(VOUT), U15.16(VOUT), U8.13(VM), U8.20(VM), U9.13(VM), U9.20(VM)",
+  "L_M2: CN2.2, U8.14(OUT2), U8.15(OUT2)",
+  "L_M1: CN2.1, U8.18(OUT1), U8.19(OUT1)",
+  "L_VCP: C21.1, U8.21(VCP)",
+  "L_CPH: C20.1, U8.22(CPH)",
+  "L_CPL: C20.2, U8.23(CPL)",
+  "L_QA: CN3.3, R30.2, R31.1",
+  "L_QB: CN3.4, R32.2, R33.1",
+  "R_DV: C30.1, U9.1(DVDD), U9.6(nOL)",
+  "R_SR: R34.1, U9.4(SR)",
+  "R_IM: R37.1, R38.1, U9.10(IPROPI1), U9.12(IPROPI2)",
+  "R_M2: CN4.2, U9.14(OUT2), U9.15(OUT2)",
+  "R_M1: CN4.1, U9.18(OUT1), U9.19(OUT1)",
+  "R_VCP: C32.1, U9.21(VCP)",
+  "R_CPH: C31.1, U9.22(CPH)",
+  "R_CPL: C31.2, U9.23(CPL)",
+  "R_QA: CN5.3, R39.2, R40.1",
+  "R_QB: CN5.4, R41.2, R42.1",
+  "F_SEL: F1.1, U10.2",
+  "F_VCC: C41.1, D2.5, F1.2, H2.2",
+  "F_SDA: D2.1, H2.3, R43.2",
+  "F_SCL: D2.3, H2.4, R44.2",
+  "F_ID: D2.4, H2.5, R45.2",
+  "D2_6: D2.6",
+  "T_SEL: F2.1, U11.2",
+  "T_VCC: C42.1, D3.5, F2.2, H3.2",
+  "T_SDA: D3.1, H3.3, R47.2",
+  "T_SCL: D3.3, H3.4, R48.2",
+  "T_ID: D3.4, H3.5, R49.2",
+  "D3_6: D3.6",
+  "B_SEL: F3.1, U12.2",
+  "B_VCC: C43.1, D4.5, F3.2, H4.2",
+  "B_SDA: D4.1, H4.3, R51.2",
+  "B_SCL: D4.3, H4.4, R52.2",
+  "B_ID: D4.4, H4.5, R53.2",
+  "D4_6: D4.6",
+  "AUX_ON: D10.2(K), D9.2(K), SW7.3",
+  "ON_SW: R61.1, R62.1, SW7.2",
+  "EXT: C44.1, D10.1(A), D5.2(K), D6.2(K), Q6.1(G), R60.1, R73.1, R74.1, U13.1(VAC), U13.24(VBUS)",
+  "B5_EN: R62.2, U16.2(EN)",
+  "FB_3: R65.2, R66.1, U14.1(FB)",
+  "SW_3: L1.1, U14.4(SW)",
+  "U14_6: U14.6(NC/PG)",
+  "M_CC: C53.1, U15.1(VCC)",
+  "M_FREQ: R67.1, U15.3(FSW)",
+  "M_SW: C52.2, L2.2, R67.2, U15.4(SW), U15.5(SW), U15.6(SW), U15.7(SW)",
+  "M_BT: C52.1, U15.8(BOOT)",
+  "M_SS: C54.1, U15.10(SS)",
+  "U15_13: U15.13(MODE)",
+  "M_FB: R71.2, R72.1, U15.17(FB)",
+  "M_CP: C56.1, R69.1, U15.18(COMP)",
+  "M_IL: R68.1, U15.19(ILIM)",
+  "M_Z: C55.1, R69.2",
+  "M_DIV: R70.2, R71.1",
+  "DOCK5: CN6.1, D6.1(A)",
+  "CN6_3: CN6.3",
+  "CN6_4: CN6.4",
+  "U13_2: U13.2(NC)",
+  "U13_3: U13.3(D+)",
+  "U13_4: U13.4(D-)",
+  "CHG_STAT_N: LED5.2(K), U13.5(STAT)",
+  "CHG_ILIM: R55.1, U13.8(ILIM)",
+  "CHG_ICHG: R56.1, U13.10(ICHG)",
+  "TS: R57.2, R58.1, R59.1, U13.11(TS)",
+  "U13_12: U13.12(VSET)",
+  "SYS: C65.1, C66.1, C68.1, C69.1, L3.2, L4.1, U13.15(SYS), U13.16(SYS), U16.3(VIN)",
+  "CHG_SW: C46.2, L3.1, U13.19(SW), U13.20(SW)",
+  "CHG_BT: C46.1, U13.21(BTST)",
+  "REGN: C45.1, R57.1, U13.22(REGN)",
+  "PMID: C47.1, C64.1, U13.23(PMID)",
+  "LED_C: LED5.1(A), R73.2",
+  "LED_D: LED6.2(A), R74.2",
+  "B_FB: R76.2, R77.1, U16.1(FB)",
+  "B_SW: L4.2, U16.5(SW)"
+ ],
+ "parts": [
+  {
+   "ref": "U1",
+   "value": "ESP32-S3-WROOM-1-N16R8",
+   "footprint": "WIRELM-SMD_ESP32-S3-WROOM-1",
+   "lcsc": "C2913202",
+   "mpn": "ESP32-S3-WROOM-1-N16R8",
+   "manufacturer": "ESPRESSIF(乐鑫)",
+   "inBom": true
+  },
+  {
+   "ref": "C1",
+   "value": "22u / 25V",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C2",
+   "value": "100n / 16V",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R1",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C3",
+   "value": "1u",
+   "footprint": "C0402",
+   "lcsc": "C52923",
+   "mpn": "CL05A105KA5NQNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "SW1",
+   "value": "RESET",
+   "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+   "lcsc": "C720477",
+   "mpn": "TS-1088-AR02016",
+   "manufacturer": "XUNPU(讯普)",
+   "inBom": true
+  },
+  {
+   "ref": "R2",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "SW2",
+   "value": "BOOT",
+   "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+   "lcsc": "C720477",
+   "mpn": "TS-1088-AR02016",
+   "manufacturer": "XUNPU(讯普)",
+   "inBom": true
+  },
+  {
+   "ref": "USBC1",
+   "value": "TYPE-C-31-M-12",
+   "footprint": "USB-C_SMD-TYPE-C-31-M-12_1",
+   "lcsc": "C165948",
+   "mpn": "TYPE-C-31-M-12",
+   "manufacturer": "韩国韩荣",
+   "inBom": true
+  },
+  {
+   "ref": "R3",
+   "value": "5.1k / 1%",
+   "footprint": "R0402",
+   "lcsc": "C25905",
+   "mpn": "0402WGF5101TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R4",
+   "value": "5.1k / 1%",
+   "footprint": "R0402",
+   "lcsc": "C25905",
+   "mpn": "0402WGF5101TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "D1",
+   "value": "USBLC6-2SC6",
+   "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "lcsc": "C7519",
+   "mpn": "USBLC6-2SC6",
+   "manufacturer": "ST(意法半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "R5",
+   "value": "22R",
+   "footprint": "R0402",
+   "lcsc": "C25092",
+   "mpn": "0402WGF220JTCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R6",
+   "value": "22R",
+   "footprint": "R0402",
+   "lcsc": "C25092",
+   "mpn": "0402WGF220JTCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "U2",
+   "value": "TCA9534PWR",
+   "footprint": "TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL",
+   "lcsc": "C783615",
+   "mpn": "TCA9534PWR",
+   "manufacturer": "TI(德州仪器)",
+   "inBom": true
+  },
+  {
+   "ref": "C4",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R7",
+   "value": "4k7",
+   "footprint": "R0402",
+   "lcsc": "C25900",
+   "mpn": "0402WGF4701TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R8",
+   "value": "4k7",
+   "footprint": "R0402",
+   "lcsc": "C25900",
+   "mpn": "0402WGF4701TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R9",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R10",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R11",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R12",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R13",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R14",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "U3",
+   "value": "MAX17048G+T10",
+   "footprint": "TDFN-8_L2.0-W2.0-P0.50-BL-EP1.2",
+   "lcsc": "C2682616",
+   "mpn": "MAX17048G+T10",
+   "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
+   "inBom": true
+  },
+  {
+   "ref": "C5",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "U4",
+   "value": "LSM6DS3TR-C",
+   "footprint": "LGA-14_L3.0-W2.5-P0.50-TL",
+   "lcsc": "C967633",
+   "mpn": "LSM6DS3TR-C",
+   "manufacturer": "ST(意法半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "C6",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C7",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "U5",
+   "value": "MAX98357AETE+T",
+   "footprint": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5",
+   "lcsc": "C910544",
+   "mpn": "MAX98357AETE+T",
+   "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
+   "inBom": true
+  },
+  {
+   "ref": "C8",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C9",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "CN1",
+   "value": "SPKR / 8R",
+   "footprint": "CONN-TH_B2B-PH-K-S",
+   "lcsc": "C131337",
+   "mpn": "B2B-PH-K-S(LF)(SN)",
+   "manufacturer": "JST",
+   "inBom": true
+  },
+  {
+   "ref": "U6",
+   "value": "ICS-43434",
+   "footprint": "MIC-SMD_6P-L3.5-W2.7-P0.90-BL",
+   "lcsc": "C5656610",
+   "mpn": "ICS-43434",
+   "manufacturer": "TDK InvenSense(应美盛)",
+   "inBom": true
+  },
+  {
+   "ref": "C10",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R15",
+   "value": "100k",
+   "footprint": "R0402",
+   "lcsc": "C25741",
+   "mpn": "0402WGF1003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "H1",
+   "value": "LCD / 1x08",
+   "footprint": "HDR-TH_8P-P2.54-V-M-3",
+   "lcsc": "C5156435",
+   "mpn": "PZ254-1-08-Z-C",
+   "manufacturer": "HCTL(华灿天禄)",
+   "inBom": true
+  },
+  {
+   "ref": "C11",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C12",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "R16",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R17",
+   "value": "100k",
+   "footprint": "R0402",
+   "lcsc": "C25741",
+   "mpn": "0402WGF1003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "Q1",
+   "value": "AO3400A",
+   "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+   "lcsc": "C20917",
+   "mpn": "AO3400A",
+   "manufacturer": "AOS",
+   "inBom": true
+  },
+  {
+   "ref": "U7",
+   "value": "74AHCT1G125",
+   "footprint": "SOT-23-5_L3.0-W1.5-P0.95-LS2.8-BL",
+   "lcsc": "C20617903",
+   "mpn": "SN74AHCT1G125DBVR(UMW)",
+   "manufacturer": "UMW(友台半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "C13",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R18",
+   "value": "330R",
+   "footprint": "R0402",
+   "lcsc": "C25104",
+   "mpn": "0402WGF3300TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R19",
+   "value": "100k",
+   "footprint": "R0402",
+   "lcsc": "C25741",
+   "mpn": "0402WGF1003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "LED1",
+   "value": "SK6812MINI-E",
+   "footprint": "LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E",
+   "lcsc": "C5149201",
+   "mpn": "SK6812MINI-E",
+   "manufacturer": "OPSCO(欧思科)",
+   "inBom": true
+  },
+  {
+   "ref": "C14",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "LED2",
+   "value": "SK6812MINI-E",
+   "footprint": "LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E",
+   "lcsc": "C5149201",
+   "mpn": "SK6812MINI-E",
+   "manufacturer": "OPSCO(欧思科)",
+   "inBom": true
+  },
+  {
+   "ref": "C15",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "LED3",
+   "value": "SK6812MINI-E",
+   "footprint": "LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E",
+   "lcsc": "C5149201",
+   "mpn": "SK6812MINI-E",
+   "manufacturer": "OPSCO(欧思科)",
+   "inBom": true
+  },
+  {
+   "ref": "C16",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "LED4",
+   "value": "SK6812MINI-E",
+   "footprint": "LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E",
+   "lcsc": "C5149201",
+   "mpn": "SK6812MINI-E",
+   "manufacturer": "OPSCO(欧思科)",
+   "inBom": true
+  },
+  {
+   "ref": "C17",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R20",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C18",
+   "value": "1u",
+   "footprint": "C0402",
+   "lcsc": "C52923",
+   "mpn": "CL05A105KA5NQNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "R21",
+   "value": "1k",
+   "footprint": "R0402",
+   "lcsc": "C11702",
+   "mpn": "0402WGF1001TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "SW3",
+   "value": "FWD",
+   "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+   "lcsc": "C720477",
+   "mpn": "TS-1088-AR02016",
+   "manufacturer": "XUNPU(讯普)",
+   "inBom": true
+  },
+  {
+   "ref": "R22",
+   "value": "4k7",
+   "footprint": "R0402",
+   "lcsc": "C25900",
+   "mpn": "0402WGF4701TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "SW4",
+   "value": "LEFT",
+   "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+   "lcsc": "C720477",
+   "mpn": "TS-1088-AR02016",
+   "manufacturer": "XUNPU(讯普)",
+   "inBom": true
+  },
+  {
+   "ref": "R23",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "SW5",
+   "value": "RIGHT",
+   "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+   "lcsc": "C720477",
+   "mpn": "TS-1088-AR02016",
+   "manufacturer": "XUNPU(讯普)",
+   "inBom": true
+  },
+  {
+   "ref": "R24",
+   "value": "22k",
+   "footprint": "R0402",
+   "lcsc": "C25768",
+   "mpn": "0402WGF2202TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "SW6",
+   "value": "OK",
+   "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+   "lcsc": "C720477",
+   "mpn": "TS-1088-AR02016",
+   "manufacturer": "XUNPU(讯普)",
+   "inBom": true
+  },
+  {
+   "ref": "U8",
+   "value": "DRV8873HPWPR",
+   "footprint": "HTSSOP-24_L7.8-W4.4-P0.65-LS6.4-BL-EP5.2",
+   "lcsc": "C2150604",
+   "mpn": "DRV8873HPWPR",
+   "manufacturer": "TI(德州仪器)",
+   "inBom": true
+  },
+  {
+   "ref": "C19",
+   "value": "1u",
+   "footprint": "C0402",
+   "lcsc": "C52923",
+   "mpn": "CL05A105KA5NQNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C20",
+   "value": "47n",
+   "footprint": "C0402",
+   "lcsc": "C380307",
+   "mpn": "TCC0402X7R473K160AT",
+   "manufacturer": "CCTC(三环)",
+   "inBom": true
+  },
+  {
+   "ref": "C21",
+   "value": "1u",
+   "footprint": "C0402",
+   "lcsc": "C52923",
+   "mpn": "CL05A105KA5NQNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "R25",
+   "value": "22k",
+   "footprint": "R0402",
+   "lcsc": "C25768",
+   "mpn": "0402WGF2202TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C22",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C23",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C24",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C25",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "CN2",
+   "value": "MOTOR / PH2",
+   "footprint": "CONN-TH_B2B-PH-K-S",
+   "lcsc": "C131337",
+   "mpn": "B2B-PH-K-S(LF)(SN)",
+   "manufacturer": "JST",
+   "inBom": true
+  },
+  {
+   "ref": "R26",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R27",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R28",
+   "value": "1k",
+   "footprint": "R0402",
+   "lcsc": "C11702",
+   "mpn": "0402WGF1001TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R29",
+   "value": "1k",
+   "footprint": "R0402",
+   "lcsc": "C11702",
+   "mpn": "0402WGF1001TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C26",
+   "value": "10n",
+   "footprint": "C0402",
+   "lcsc": "C15195",
+   "mpn": "CL05B103KB5NNNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "CN3",
+   "value": "ENC / PH4",
+   "footprint": "CONN-TH_B4B-PH-K-S",
+   "lcsc": "C131334",
+   "mpn": "B4B-PH-K-S(LF)(SN)",
+   "manufacturer": "JST",
+   "inBom": true
+  },
+  {
+   "ref": "C27",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R30",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R31",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C28",
+   "value": "1n",
+   "footprint": "C0402",
+   "lcsc": "C1523",
+   "mpn": "0402B102K500NT",
+   "manufacturer": "FH(风华)",
+   "inBom": true
+  },
+  {
+   "ref": "R32",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R33",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C29",
+   "value": "1n",
+   "footprint": "C0402",
+   "lcsc": "C1523",
+   "mpn": "0402B102K500NT",
+   "manufacturer": "FH(风华)",
+   "inBom": true
+  },
+  {
+   "ref": "U9",
+   "value": "DRV8873HPWPR",
+   "footprint": "HTSSOP-24_L7.8-W4.4-P0.65-LS6.4-BL-EP5.2",
+   "lcsc": "C2150604",
+   "mpn": "DRV8873HPWPR",
+   "manufacturer": "TI(德州仪器)",
+   "inBom": true
+  },
+  {
+   "ref": "C30",
+   "value": "1u",
+   "footprint": "C0402",
+   "lcsc": "C52923",
+   "mpn": "CL05A105KA5NQNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C31",
+   "value": "47n",
+   "footprint": "C0402",
+   "lcsc": "C380307",
+   "mpn": "TCC0402X7R473K160AT",
+   "manufacturer": "CCTC(三环)",
+   "inBom": true
+  },
+  {
+   "ref": "C32",
+   "value": "1u",
+   "footprint": "C0402",
+   "lcsc": "C52923",
+   "mpn": "CL05A105KA5NQNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "R34",
+   "value": "22k",
+   "footprint": "R0402",
+   "lcsc": "C25768",
+   "mpn": "0402WGF2202TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C33",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C34",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C35",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C36",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "CN4",
+   "value": "MOTOR / PH2",
+   "footprint": "CONN-TH_B2B-PH-K-S",
+   "lcsc": "C131337",
+   "mpn": "B2B-PH-K-S(LF)(SN)",
+   "manufacturer": "JST",
+   "inBom": true
+  },
+  {
+   "ref": "R35",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R36",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R37",
+   "value": "1k",
+   "footprint": "R0402",
+   "lcsc": "C11702",
+   "mpn": "0402WGF1001TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R38",
+   "value": "1k",
+   "footprint": "R0402",
+   "lcsc": "C11702",
+   "mpn": "0402WGF1001TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C37",
+   "value": "10n",
+   "footprint": "C0402",
+   "lcsc": "C15195",
+   "mpn": "CL05B103KB5NNNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "CN5",
+   "value": "ENC / PH4",
+   "footprint": "CONN-TH_B4B-PH-K-S",
+   "lcsc": "C131334",
+   "mpn": "B4B-PH-K-S(LF)(SN)",
+   "manufacturer": "JST",
+   "inBom": true
+  },
+  {
+   "ref": "C38",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R39",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R40",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C39",
+   "value": "1n",
+   "footprint": "C0402",
+   "lcsc": "C1523",
+   "mpn": "0402B102K500NT",
+   "manufacturer": "FH(风华)",
+   "inBom": true
+  },
+  {
+   "ref": "R41",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R42",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C40",
+   "value": "1n",
+   "footprint": "C0402",
+   "lcsc": "C1523",
+   "mpn": "0402B102K500NT",
+   "manufacturer": "FH(风华)",
+   "inBom": true
+  },
+  {
+   "ref": "U10",
+   "value": "VSEL / 1x03",
+   "footprint": "HDR-TH_3P-P2.54-V-M",
+   "lcsc": "C18197910",
+   "mpn": "PZ254-1-03-Z-2.5-G1",
+   "manufacturer": "HCTL(华灿天禄)",
+   "inBom": true
+  },
+  {
+   "ref": "F1",
+   "value": "500mA",
+   "footprint": "F1206",
+   "lcsc": "C75464",
+   "mpn": "MF-NSMF050-2",
+   "manufacturer": "BOURNS",
+   "inBom": true
+  },
+  {
+   "ref": "C41",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R43",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R44",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R45",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R46",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "D2",
+   "value": "USBLC6-4SC6",
+   "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "lcsc": "C111212",
+   "mpn": "USBLC6-4SC6",
+   "manufacturer": "ST(意法半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "H2",
+   "value": "FRONT / 1x05",
+   "footprint": "HDR-TH_5P-P2.54-V-M",
+   "lcsc": "C2894928",
+   "mpn": "PZ254-1-05-Z-8.5",
+   "manufacturer": "HCTL(华灿天禄)",
+   "inBom": true
+  },
+  {
+   "ref": "U11",
+   "value": "VSEL / 1x03",
+   "footprint": "HDR-TH_3P-P2.54-V-M",
+   "lcsc": "C18197910",
+   "mpn": "PZ254-1-03-Z-2.5-G1",
+   "manufacturer": "HCTL(华灿天禄)",
+   "inBom": true
+  },
+  {
+   "ref": "F2",
+   "value": "500mA",
+   "footprint": "F1206",
+   "lcsc": "C75464",
+   "mpn": "MF-NSMF050-2",
+   "manufacturer": "BOURNS",
+   "inBom": true
+  },
+  {
+   "ref": "C42",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R47",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R48",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R49",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R50",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "D3",
+   "value": "USBLC6-4SC6",
+   "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "lcsc": "C111212",
+   "mpn": "USBLC6-4SC6",
+   "manufacturer": "ST(意法半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "H3",
+   "value": "TOP / REAR / 1x05",
+   "footprint": "HDR-TH_5P-P2.54-V-M",
+   "lcsc": "C2894928",
+   "mpn": "PZ254-1-05-Z-8.5",
+   "manufacturer": "HCTL(华灿天禄)",
+   "inBom": true
+  },
+  {
+   "ref": "U12",
+   "value": "VSEL / 1x03",
+   "footprint": "HDR-TH_3P-P2.54-V-M",
+   "lcsc": "C18197910",
+   "mpn": "PZ254-1-03-Z-2.5-G1",
+   "manufacturer": "HCTL(华灿天禄)",
+   "inBom": true
+  },
+  {
+   "ref": "F3",
+   "value": "500mA",
+   "footprint": "F1206",
+   "lcsc": "C75464",
+   "mpn": "MF-NSMF050-2",
+   "manufacturer": "BOURNS",
+   "inBom": true
+  },
+  {
+   "ref": "C43",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R51",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R52",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R53",
+   "value": "100R",
+   "footprint": "R0402",
+   "lcsc": "C25076",
+   "mpn": "0402WGF1000TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R54",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "D4",
+   "value": "USBLC6-4SC6",
+   "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "lcsc": "C111212",
+   "mpn": "USBLC6-4SC6",
+   "manufacturer": "ST(意法半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "H4",
+   "value": "BOTTOM / 1x05",
+   "footprint": "HDR-TH_5P-P2.54-V-M",
+   "lcsc": "C2894928",
+   "mpn": "PZ254-1-05-Z-8.5",
+   "manufacturer": "HCTL(华灿天禄)",
+   "inBom": true
+  },
+  {
+   "ref": "SW7",
+   "value": "MAIN / SPDT",
+   "footprint": "SW-TH_MSK12C02",
+   "lcsc": "C431540",
+   "mpn": "MSK12C02",
+   "manufacturer": "SHOU HAN(首韩)",
+   "inBom": true
+  },
+  {
+   "ref": "R60",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "D9",
+   "value": "SS54",
+   "footprint": "SMA_L4.4-W2.8-LS5.4-R-RD",
+   "lcsc": "C22452",
+   "mpn": "SS54",
+   "manufacturer": "MDD(辰达半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "D10",
+   "value": "SS54",
+   "footprint": "SMA_L4.4-W2.8-LS5.4-R-RD",
+   "lcsc": "C22452",
+   "mpn": "SS54",
+   "manufacturer": "MDD(辰达半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "R61",
+   "value": "100k",
+   "footprint": "R0402",
+   "lcsc": "C25741",
+   "mpn": "0402WGF1003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R62",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R63",
+   "value": "2k2",
+   "footprint": "R0402",
+   "lcsc": "C25879",
+   "mpn": "0402WGF2201TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R64",
+   "value": "47k",
+   "footprint": "R0402",
+   "lcsc": "C25792",
+   "mpn": "0402WGF4702TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "Q6",
+   "value": "AO3400A",
+   "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+   "lcsc": "C20917",
+   "mpn": "AO3400A",
+   "manufacturer": "AOS",
+   "inBom": true
+  },
+  {
+   "ref": "U14",
+   "value": "TLV62569DRLR",
+   "footprint": "SOT-563_L1.6-W1.2-P0.50-LS1.6-BL",
+   "lcsc": "C163217",
+   "mpn": "TLV62569DRLR",
+   "manufacturer": "TI(德州仪器)",
+   "inBom": true
+  },
+  {
+   "ref": "C48",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C49",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "L1",
+   "value": "2u2 / 4.5A",
+   "footprint": "IND-SMD_L4.4-W4.0_PHC0420",
+   "lcsc": "C5349665",
+   "mpn": "APH0420T2R2M",
+   "manufacturer": "APV(爱普微)",
+   "inBom": true
+  },
+  {
+   "ref": "R65",
+   "value": "453k",
+   "footprint": "R0402",
+   "lcsc": "C27009",
+   "mpn": "0402WGF4533TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R66",
+   "value": "100k",
+   "footprint": "R0402",
+   "lcsc": "C25741",
+   "mpn": "0402WGF1003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C50",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C51",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "U15",
+   "value": "TPS61088RHLR",
+   "footprint": "VQFN-20_L4.6-W3.6-P0.50-BL",
+   "lcsc": "C87357",
+   "mpn": "TPS61088RHLR",
+   "manufacturer": "TI(德州仪器)",
+   "inBom": true
+  },
+  {
+   "ref": "L2",
+   "value": "1uH / XAL7070",
+   "footprint": "IND-SMD_L7.5-W7.2-1",
+   "lcsc": "C6609502",
+   "mpn": "XAL7070-102MEC",
+   "manufacturer": "Coilcraft(线艺)",
+   "inBom": true
+  },
+  {
+   "ref": "C52",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "R67",
+   "value": "270k",
+   "footprint": "R0402",
+   "lcsc": "C25770",
+   "mpn": "0402WGF2703TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C53",
+   "value": "2u2",
+   "footprint": "C0402",
+   "lcsc": "C107369",
+   "mpn": "CL05A225KP5NSNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C54",
+   "value": "47n",
+   "footprint": "C0402",
+   "lcsc": "C380307",
+   "mpn": "TCC0402X7R473K160AT",
+   "manufacturer": "CCTC(三环)",
+   "inBom": true
+  },
+  {
+   "ref": "R68",
+   "value": "120k",
+   "footprint": "R0402",
+   "lcsc": "C25750",
+   "mpn": "0402WGF1203TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R69",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C55",
+   "value": "10n",
+   "footprint": "C0402",
+   "lcsc": "C15195",
+   "mpn": "CL05B103KB5NNNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C56",
+   "value": "100p",
+   "footprint": "C0402",
+   "lcsc": "C1546",
+   "mpn": "0402CG101J500NT",
+   "manufacturer": "FH(风华)",
+   "inBom": true
+  },
+  {
+   "ref": "R70",
+   "value": "200k",
+   "footprint": "R0402",
+   "lcsc": "C25764",
+   "mpn": "0402WGF2003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R71",
+   "value": "200k",
+   "footprint": "R0402",
+   "lcsc": "C25764",
+   "mpn": "0402WGF2003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R72",
+   "value": "100k",
+   "footprint": "R0402",
+   "lcsc": "C25741",
+   "mpn": "0402WGF1003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C57",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C58",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C59",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C60",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C61",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C62",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C63",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C76",
+   "value": "220u / 16V",
+   "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-FD",
+   "lcsc": "C473423",
+   "mpn": "VZH221M1CTR-0607L",
+   "manufacturer": "Lelon(立隆)",
+   "inBom": true
+  },
+  {
+   "ref": "C77",
+   "value": "220u / 16V",
+   "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-FD",
+   "lcsc": "C473423",
+   "mpn": "VZH221M1CTR-0607L",
+   "manufacturer": "Lelon(立隆)",
+   "inBom": true
+  },
+  {
+   "ref": "CN6",
+   "value": "DOCK / DNP",
+   "footprint": "CONN-SMD_2P-P2.54_XH2.54-2AB",
+   "lcsc": "C146125",
+   "mpn": "XH-2P立贴",
+   "manufacturer": "BOOMELE(博穆精密)",
+   "inBom": false
+  },
+  {
+   "ref": "D5",
+   "value": "SS54",
+   "footprint": "SMA_L4.4-W2.8-LS5.4-R-RD",
+   "lcsc": "C22452",
+   "mpn": "SS54",
+   "manufacturer": "MDD(辰达半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "D6",
+   "value": "SS54",
+   "footprint": "SMA_L4.4-W2.8-LS5.4-R-RD",
+   "lcsc": "C22452",
+   "mpn": "SS54",
+   "manufacturer": "MDD(辰达半导体)",
+   "inBom": true
+  },
+  {
+   "ref": "C44",
+   "value": "1u",
+   "footprint": "C0402",
+   "lcsc": "C52923",
+   "mpn": "CL05A105KA5NQNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "CN7",
+   "value": "VH / 10A",
+   "footprint": "CONN-TH_B2P-VH-LF-SN",
+   "lcsc": "C160315",
+   "mpn": "B2P-VH(LF)(SN)",
+   "manufacturer": "JST",
+   "inBom": true
+  },
+  {
+   "ref": "U13",
+   "value": "BQ25606RGER",
+   "footprint": "VQFN-24_L4.0-W4.0-P0.50-TL-EP2.8",
+   "lcsc": "C374063",
+   "mpn": "BQ25606RGER",
+   "manufacturer": "TI(德州仪器)",
+   "inBom": true
+  },
+  {
+   "ref": "R55",
+   "value": "240R",
+   "footprint": "R0402",
+   "lcsc": "C25094",
+   "mpn": "0402WGF2400TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R56",
+   "value": "453R",
+   "footprint": "R0402",
+   "lcsc": "C270599",
+   "mpn": "0402WGF4530TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R57",
+   "value": "5k23",
+   "footprint": "R0402",
+   "lcsc": "C25907",
+   "mpn": "0402WGF5231TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R58",
+   "value": "30k1",
+   "footprint": "R0402",
+   "lcsc": "C29402",
+   "mpn": "0402WGF3012TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C45",
+   "value": "4u7",
+   "footprint": "C0402",
+   "lcsc": "C23733",
+   "mpn": "CL05A475MP5NRNC",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C46",
+   "value": "47n",
+   "footprint": "C0402",
+   "lcsc": "C380307",
+   "mpn": "TCC0402X7R473K160AT",
+   "manufacturer": "CCTC(三环)",
+   "inBom": true
+  },
+  {
+   "ref": "C47",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C64",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "L3",
+   "value": "1uH / 6A",
+   "footprint": "IND-SMD_L4.4-W4.2",
+   "lcsc": "C5349664",
+   "mpn": "APH0420T1R0M",
+   "manufacturer": "APV(爱普微)",
+   "inBom": true
+  },
+  {
+   "ref": "C65",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C66",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C67",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "R59",
+   "value": "10k NTC / 3435",
+   "footprint": "RES-TH_BD2.8_NTC-10K",
+   "lcsc": "C5439718",
+   "mpn": "MF52B103F3435L100",
+   "manufacturer": "SURGING(绍鑫)",
+   "inBom": true
+  },
+  {
+   "ref": "LED5",
+   "value": "RED / CHARGE",
+   "footprint": "LED-SMD_L1.6-W0.8-R-RD",
+   "lcsc": "C2286",
+   "mpn": "KT-0603R",
+   "manufacturer": "KENTO",
+   "inBom": true
+  },
+  {
+   "ref": "R73",
+   "value": "2k2",
+   "footprint": "R0402",
+   "lcsc": "C25879",
+   "mpn": "0402WGF2201TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "LED6",
+   "value": "BLUE / INPUT",
+   "footprint": "LED0603-RD",
+   "lcsc": "C2288",
+   "mpn": "Blue light 0603",
+   "manufacturer": "KENTO",
+   "inBom": true
+  },
+  {
+   "ref": "R74",
+   "value": "2k2",
+   "footprint": "R0402",
+   "lcsc": "C25879",
+   "mpn": "0402WGF2201TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R75",
+   "value": "10k",
+   "footprint": "R0402",
+   "lcsc": "C25744",
+   "mpn": "0402WGF1002TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "U16",
+   "value": "TPS61023DRLR",
+   "footprint": "SOT-563_L1.6-W1.2-P0.50-LS1.6-BR",
+   "lcsc": "C919459",
+   "mpn": "TPS61023DRLR",
+   "manufacturer": "TI(德州仪器)",
+   "inBom": true
+  },
+  {
+   "ref": "L4",
+   "value": "1uH / 6A",
+   "footprint": "IND-SMD_L4.4-W4.2",
+   "lcsc": "C5349664",
+   "mpn": "APH0420T1R0M",
+   "manufacturer": "APV(爱普微)",
+   "inBom": true
+  },
+  {
+   "ref": "R76",
+   "value": "750k",
+   "footprint": "R0402",
+   "lcsc": "C122545",
+   "mpn": "0402WGF7503TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "R77",
+   "value": "100k",
+   "footprint": "R0402",
+   "lcsc": "C25741",
+   "mpn": "0402WGF1003TCE",
+   "manufacturer": "UNI-ROYAL(厚声)",
+   "inBom": true
+  },
+  {
+   "ref": "C68",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C69",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "C70",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C71",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C72",
+   "value": "22u",
+   "footprint": "C0805",
+   "lcsc": "C45783",
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "SAMSUNG(三星)",
+   "inBom": true
+  },
+  {
+   "ref": "C73",
+   "value": "100n",
+   "footprint": "C0402",
+   "lcsc": "C60474",
+   "mpn": "CC0402KRX7R7BB104",
+   "manufacturer": "YAGEO(国巨)",
+   "inBom": true
+  },
+  {
+   "ref": "D7",
+   "value": "SMBJ7.0A",
+   "footprint": "SMB_L4.6-W3.6-LS5.3-RD",
+   "lcsc": "C224024",
+   "mpn": "SMBJ7.0A",
+   "manufacturer": "Littelfuse(美国力特)",
+   "inBom": true
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T11:57:36",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG04 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 127.0
+                            },
+                            "uuid": "877f9bd4-462b-4613-ad6d-0612d6fdd269"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG05 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 45.72,
+                                "y": 132.08
+                            },
+                            "uuid": "5ee14c0f-b28b-4f00-8781-d7ab4e2b0fb3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG06 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 132.08
+                            },
+                            "uuid": "a71fddf3-4f42-4c97-970f-395bf9e455b8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR301 Pin 1 [VM, Power input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 127.0
+                            },
+                            "uuid": "31f5b2cc-c128-4ad8-a850-971e403576d5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG08 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 132.08
+                            },
+                            "uuid": "b08b179f-22a9-4188-8951-e392e881d71a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR303 Pin 1 [SYS, Power input, Line]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 127.0
+                            },
+                            "uuid": "37e8fb38-519b-4527-ad89-92d9573a3ea7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR304 Pin 1 [EXT, Power input, Line]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 127.0
+                            },
+                            "uuid": "2ab48d23-259d-47fa-84d2-5f43e065eb39"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR305 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 127.0
+                            },
+                            "uuid": "e3d7ed59-a637-4d2a-a21c-128d84493452"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        },
+        {
+            "path": "/01_MCU_USB/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/6e500d96-74f0-4da3-9657-3acd36b9eaa1",
+            "violations": []
+        },
+        {
+            "path": "/02_Power_Charger/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/c746105c-8d73-4303-ad21-e67a6be286a9",
+            "violations": []
+        },
+        {
+            "path": "/03_Motors_Encoders/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/6fc4d2e7-5361-41a5-91c4-ed34e6818cba",
+            "violations": []
+        },
+        {
+            "path": "/04_HMI_Audio_IMU/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/9327f6a4-19d7-4ae0-a73c-3551a38f3d6b",
+            "violations": [
+                {
+                    "description": "I pin di tipo Bidirectional e Power output sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [SDO/SA0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 144.78
+                            },
+                            "uuid": "598bcac6-7381-4e89-98a3-239b5b43b12e"
+                        },
+                        {
+                            "description": "Symbol #FLG04 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 127.0
+                            },
+                            "uuid": "877f9bd4-462b-4613-ad6d-0612d6fdd269"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "I pin di tipo Bidirectional e Power output sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 2 [SDX, Bidirectional, Line]",
+                            "pos": {
+                                "x": 167.64,
+                                "y": 147.32
+                            },
+                            "uuid": "817a383b-1749-4282-ab8e-7e1f508a1de6"
+                        },
+                        {
+                            "description": "Symbol #FLG04 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 127.0
+                            },
+                            "uuid": "877f9bd4-462b-4613-ad6d-0612d6fdd269"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "I pin di tipo Unspecified e Power input sono connessi",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 81.28
+                            },
+                            "uuid": "a97673d9-c1d2-4408-837b-2617cf3e68cc"
+                        },
+                        {
+                            "description": "Symbol #PWR233 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 83.82
+                            },
+                            "uuid": "a2f4c00f-d055-4e95-af38-383039c06148"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/05_Expansion_Bays/",
+            "uuid_path": "/c419b90a-c2a3-454e-9cd3-81d89fda9ae3/c1e94fa7-d7da-43bf-aba3-48bd01a1d798",
+            "violations": []
+        }
+    ],
+    "source": "Robot_Salesiani-revA1-draft3.kicad_sch"
+}
