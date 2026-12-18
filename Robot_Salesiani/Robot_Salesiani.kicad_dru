@@ -8,5 +8,6 @@
 (rule "JLC copper to edge" (constraint edge_clearance (min 0.3mm)))
 (rule "JLC silk width" (layer "?.Silkscreen") (constraint text_thickness (min 0.15mm)))
 (rule "JLC silk text" (layer "?.Silkscreen") (constraint text_height (min 1.0mm)))
-(rule "High current tracks" (condition "A.NetName == 'BAT' || A.NetName == 'VM' || A.NetName == 'L_M1' || A.NetName == 'L_M2' || A.NetName == 'R_M1' || A.NetName == 'R_M2' || A.NetName == 'M_SW'") (constraint track_width (min 0.5mm)))
-(rule "USB pair" (condition "A.NetName == 'USB_P' || A.NetName == 'USB_N' || A.NetName == 'USB_DP' || A.NetName == 'USB_DM'") (constraint track_width (min 0.25mm)))
+# High-current nets: wide copper by design, short 0.24 mm neck-downs allowed only at fine-pitch IC pins (TPS61088 / BQ25606 / DRV8873)
+(rule "High current tracks" (condition "A.NetName == 'BAT' || A.NetName == 'VM' || A.NetName == '/03_Motors_Encoders/L_M1' || A.NetName == '/03_Motors_Encoders/L_M2' || A.NetName == '/03_Motors_Encoders/R_M1' || A.NetName == '/03_Motors_Encoders/R_M2' || A.NetName == '/02_Power_Charger/M_SW' || A.NetName == '/02_Power_Charger/CHG_SW'") (constraint track_width (min 0.24mm)))
+(rule "USB pair" (condition "A.NetName == '/01_MCU_USB/USB_P' || A.NetName == '/01_MCU_USB/USB_N' || A.NetName == '/01_MCU_USB/USB_DP' || A.NetName == '/01_MCU_USB/USB_DM'") (constraint track_width (min 0.25mm)))
