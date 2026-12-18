@@ -51,7 +51,7 @@ Quota `Z = 0,0 mm` = **piano di appoggio del banco** (punto di tangenza inferior
 | **7,0 → 9,2** | 2,2 | **Fondo Guscio Inferiore (Blu Cobalto)** | Contiene finestra per pad di ricarica `CN6` (o pogo-pin passanti), finestra Baia Inferiore (Line Follower) e sedi magneti di allineamento Dock. |
 | **9,2 → 29,2** | 20,0 | **Vano Inferiore (Batteria + Motoriduttori)** | **Batteria LiPo 1S 3000 mAh** (es. 104060 o 954565, spessore max **10,5 mm**, adagiata sul fondo in culla dedicata da `Z = 9,2` a `19,7 mm` con pad in schiuma EVA 1,5 mm + NTC incollata sopra). **Motoriduttori DC 6 V** (N20 o micro-gearbox Ø 16–20 mm con encoder posteriore) collocati ai lati lungo l'asse `Z = 23,0 mm` (ingombro verticale `Z = 13,0 → 33,0 mm`, ma lateralmente esterni agli intagli PCB o sotto le ali). |
 | **29,2 → 31,2** | 2,0 | **Luce di Sicurezza / Colonnine M3** | 4 colonnine M3 che portano il piano di appoggio PCB a **`Z = 31,2 mm`**. Garantisce almeno 10 mm liberi sopra la batteria per il passaggio dei cavi JST-VH/PH e i pin through-hole inferiori (max sporgenza 2,0 mm). |
-| **31,2 → 32,8** | 1,6 | **PCB Principale Rev A.1 (FR-4, 2 strati)** | Dimensioni **95,0 × 84,0 mm**, 4 fori M3 (`MH1..MH4`) con passo **82,0 × 71,0 mm**. Assemblaggio componenti su lato **Top** (`Z = 32,8+`); lato **Bottom** solo pad ENIG `CN6` (con prolunga/ponte pogo verso il fondo scocca a `Z = 7,0 mm`). |
+| **31,2 → 32,8** | 1,6 | **PCB Principale Rev A.1 (FR-4, 4 strati)** | Dimensioni **95,0 × 84,0 mm** (angoli `R11 mm`, intagli passaruota laterali `9,0 × 34,0 mm`), 4 fori M3 (`MH1..MH4`) con passo **83,4 × 64,0 mm**. Assemblaggio componenti su lato **Top** (`Z = 32,8+`); lato **Bottom** solo pad ENIG `CN6` (con prolunga/ponte pogo verso il fondo scocca a `Z = 7,0 mm`). |
 | **32,8 → 42,8** | 10,0 | **Componenti Top PCB & Elettronica HMI** | Altezza max componenti SMD: induttore `L2` (7,0 mm), condensatori `C76/C77` (7,0 mm), connettori JST-PH/VH (6,0–8,5 mm), header display `H1`. |
 | **42,8 → 51,5** | 8,7 | **Gruppo HMI Superiore (Display + Tasti + Diffusore LED)** | Modulo **Display IPS a colori** (es. 1,69" / 2,0" ST7789 SPI, montato su distanziali o direttamente nel telaio scocca superiore, faccia vetro a filo a `Z = 51,8 mm`). **4 keycap ergonomici** (`FWD`, `LEFT`, `RIGHT`, `OK`) con stelo guida che attua gli switch `SW3..SW6` (`TS-1088`). **Barra diffusore** in policarbonato/PLA traslucido opalino sopra `LED1..LED4`. |
 | **51,5 → 54,0** | 2,5 | **Scocca Superiore (Bianco Opaco)** | Cupola superiore arrotondata, bordo display a filo, sede incassata per la **Top Bay** magnetica sul dorso posteriore. |
@@ -66,12 +66,14 @@ Coordinate estratte dal layout KiCad Rev A.1 (riferite all'angolo anteriore-sini
 
 ### 4.1 Fori di Fissaggio M3 (`Ø 3,2 mm`, testa vite Ø 6,0 mm keep-out)
 
-| Rif. | Posizione X (mm) | Posizione Y (mm) | Note |
-|---|---|---|---|
-| `MH1` (Anteriore SX) | `6,50` | `6,50` | Passo X = **82,00 mm** |
-| `MH2` (Anteriore DX) | `88,50` | `6,50` | Passo Y = **71,00 mm** |
-| `MH3` (Posteriore SX) | `6,50` | `77,50` | Simmetria perfetta rispetto all'asse centrale `X = 47,50 mm` |
-| `MH4` (Posteriore DX) | `88,50` | `77,50` | Consigliati 4 inserti M3 sul guscio inferiore |
+Geometria PCB definitiva **4 strati** (`95,0 × 84,0 mm`, angoli arrotondati **R11,0 mm**, intagli passaruota laterali **9,0 × 34,0 mm**):
+
+| Rif. | Coord. KiCad (X, Y mm) | Posizione Locale X (mm) | Posizione Locale Y (mm) | Note |
+|---|---|---|---|---|
+| `MH1` (Anteriore SX) | `(105,80 ; 110,00)` | `5,80` | `10,00` | Passo X = **83,40 mm** |
+| `MH2` (Anteriore DX) | `(189,20 ; 110,00)` | `89,20` | `10,00` | Passo Y = **64,00 mm** |
+| `MH3` (Posteriore SX) | `(105,80 ; 174,00)` | `5,80` | `74,00` | Simmetria perfetta rispetto all'asse centrale `X = 47,50 mm` |
+| `MH4` (Posteriore DX) | `(189,20 ; 174,00)` | `89,20` | `74,00` | Consigliati 4 inserti a caldo M3 sul guscio inferiore |
 
 ### 4.2 Posizione Elementi Interfaccia Utente e Connettori (per Aperture Scocca)
 

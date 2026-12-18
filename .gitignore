@@ -1,12 +1,10 @@
-# For PCBs designed using KiCad: https://www.kicad.org/
-# Format documentation: https://kicad.org/help/file-formats/
-
-# Temporary files
+# KiCad temporary & backup files
 *.000
 *.bak
 *.bck
 *.kicad_pcb-bak
 *.kicad_sch-bak
+*-backups/
 *-backups
 *.kicad_prl
 *.sch-bak
@@ -16,16 +14,27 @@ _autosave-*
 *-save.pro
 *-save.kicad_pcb
 fp-info-cache
+*.lck
 ~*.lck
 \#auto_saved_files#
 
-# Netlist files (exported from Eeschema)
+# Netlist & autorouter temporary files
 *.net
-
-# Autorouter files (exported from Pcbnew)
 *.dsn
 *.ses
 
-# Exported BOM files
-*.xml
-*.csv
+# OS temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Microsoft Office temporary lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Temporary helper scripts
+inspect_data.py
+__pycache__/
+*.pyc
