@@ -1,0 +1,425 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T20:57:52",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "stage11_silk.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Connessione rame troppo stretta (vincoli impostazioni scheda larghezza minima connessione 0,1500 mm; reale 0,1234 mm) (In2.Cu)",
+            "items": [
+                {
+                    "description": "Via [GND] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 181.0
+                    },
+                    "uuid": "f13c7f1f-ad27-442e-9abf-3b4736561d0b"
+                },
+                {
+                    "description": "Piazzola PTH  SH [GND] di USBC1",
+                    "pos": {
+                        "x": 114.18,
+                        "y": 180.35
+                    },
+                    "uuid": "14437707-8b86-4a78-b396-5c4d5c6294b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "connection_width"
+        },
+        {
+            "description": "Connessione rame troppo stretta (vincoli impostazioni scheda larghezza minima connessione 0,1500 mm; reale 0,1234 mm) (F.Cu)",
+            "items": [
+                {
+                    "description": "Piazzola PTH  SH [GND] di USBC1",
+                    "pos": {
+                        "x": 114.18,
+                        "y": 180.35
+                    },
+                    "uuid": "14437707-8b86-4a78-b396-5c4d5c6294b9"
+                },
+                {
+                    "description": "Via [GND] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 181.0
+                    },
+                    "uuid": "f13c7f1f-ad27-442e-9abf-3b4736561d0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "connection_width"
+        },
+        {
+            "description": "Connessione rame troppo stretta (vincoli impostazioni scheda larghezza minima connessione 0,1500 mm; reale 0,1234 mm) (B.Cu)",
+            "items": [
+                {
+                    "description": "Via [GND] su F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 181.0
+                    },
+                    "uuid": "f13c7f1f-ad27-442e-9abf-3b4736561d0b"
+                },
+                {
+                    "description": "Piazzola PTH  SH [GND] di USBC1",
+                    "pos": {
+                        "x": 114.18,
+                        "y": 180.35
+                    },
+                    "uuid": "14437707-8b86-4a78-b396-5c4d5c6294b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "connection_width"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segmento su Edge.Cuts",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 100.0
+                    },
+                    "uuid": "f4ffce1a-6fd9-4066-839a-a25813b51d7f"
+                },
+                {
+                    "description": "Segmento di U1 su F.Silkscreen",
+                    "pos": {
+                        "x": 123.8,
+                        "y": 99.85
+                    },
+                    "uuid": "4c9df758-62c5-4038-b122-ac5d434d18c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segmento su Edge.Cuts",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 100.0
+                    },
+                    "uuid": "f4ffce1a-6fd9-4066-839a-a25813b51d7f"
+                },
+                {
+                    "description": "Segmento di U1 su F.Silkscreen",
+                    "pos": {
+                        "x": 142.2,
+                        "y": 99.85
+                    },
+                    "uuid": "85e7a0f5-a354-4e2d-abef-224f44c1b0c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta L4",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 168.0
+                    },
+                    "uuid": "10f7e495-6355-44cd-8927-93d2fe70aa4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta LED4",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 129.5
+                    },
+                    "uuid": "3ecfdb98-f5d2-4ca8-8455-17ae3cfacd8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "I'impronta 'D_SMB' non corrisponde alla copia nella libreria 'Diode_SMD'",
+            "items": [
+                {
+                    "description": "Impronta D7",
+                    "pos": {
+                        "x": 128.699999,
+                        "y": 160.3
+                    },
+                    "uuid": "4f83bb77-d05f-439c-a77e-62e99db781cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta U1",
+                    "pos": {
+                        "x": 133.0,
+                        "y": 112.75
+                    },
+                    "uuid": "59db7198-a703-466b-9a95-5fd23bd2d74e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta LED1",
+                    "pos": {
+                        "x": 131.0,
+                        "y": 129.5
+                    },
+                    "uuid": "68221f5e-1006-4ed9-9a14-263f3880ba4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta LED2",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 129.5
+                    },
+                    "uuid": "9ca8420e-7068-4c99-9194-5e8216427149"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta R59",
+                    "pos": {
+                        "x": 110.85,
+                        "y": 167.0
+                    },
+                    "uuid": "b0eb9d5f-419b-4b33-b58c-c59f407702fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta U15",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 168.0
+                    },
+                    "uuid": "da06a3fe-be78-4c38-a124-96dfa409b74d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta LED3",
+                    "pos": {
+                        "x": 153.0,
+                        "y": 129.5
+                    },
+                    "uuid": "da7a9b61-c550-4731-8367-828bca0941ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta L1",
+                    "pos": {
+                        "x": 120.3,
+                        "y": 135.4
+                    },
+                    "uuid": "dbe0eb7b-442f-4835-a79a-0a9b3364461e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta L3",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 166.3
+                    },
+                    "uuid": "de394edb-be0d-49fb-a41c-21cc264828d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "La configurazione corrente non include la libreria impronte 'Robot_Salesiani_LCSC'",
+            "items": [
+                {
+                    "description": "Impronta CN6",
+                    "pos": {
+                        "x": 147.5,
+                        "y": 158.0
+                    },
+                    "uuid": "99bff802-b909-4a8b-a961-a9d7609023cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di LED4 su F.Silkscreen",
+                    "pos": {
+                        "x": 165.35,
+                        "y": 131.25
+                    },
+                    "uuid": "54069a1d-2a58-48f4-9c88-a6d27b47d533"
+                },
+                {
+                    "description": "Piazzola 1 [/04_HMI_Audio_IMU/PIX_4] di LED4 su F.Cu",
+                    "pos": {
+                        "x": 165.5,
+                        "y": 130.35
+                    },
+                    "uuid": "7d5a5208-9a42-4362-92e3-8a133e2c3b27"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di LED3 su F.Silkscreen",
+                    "pos": {
+                        "x": 154.35,
+                        "y": 131.25
+                    },
+                    "uuid": "c1481db6-6349-46c9-b1bb-57db25a58ac7"
+                },
+                {
+                    "description": "Piazzola 1 [/04_HMI_Audio_IMU/PIX_3] di LED3 su F.Cu",
+                    "pos": {
+                        "x": 154.5,
+                        "y": 130.35
+                    },
+                    "uuid": "55c12cff-cf1a-4931-924f-27ed9a5a7cb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di LED1 su F.Silkscreen",
+                    "pos": {
+                        "x": 132.35,
+                        "y": 131.25
+                    },
+                    "uuid": "a4e11758-dc46-4e3f-8f3a-49cc5f93ea08"
+                },
+                {
+                    "description": "Piazzola 1 [/04_HMI_Audio_IMU/PIX_1] di LED1 su F.Cu",
+                    "pos": {
+                        "x": 132.5,
+                        "y": 130.35
+                    },
+                    "uuid": "011570fc-5578-43a0-80b3-bc857024a7ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segmento di LED2 su F.Silkscreen",
+                    "pos": {
+                        "x": 143.35,
+                        "y": 131.25
+                    },
+                    "uuid": "1fa26b69-44bb-4fcc-bf32-8712b3fe55e5"
+                },
+                {
+                    "description": "Piazzola 1 [/04_HMI_Audio_IMU/PIX_2] di LED2 su F.Cu",
+                    "pos": {
+                        "x": 143.5,
+                        "y": 130.35
+                    },
+                    "uuid": "8992be27-93ad-449c-88a0-236cec4d94fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

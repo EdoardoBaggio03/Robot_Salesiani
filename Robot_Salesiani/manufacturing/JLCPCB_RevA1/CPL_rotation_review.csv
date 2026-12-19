@@ -1,0 +1,49 @@
+Designator,Value,Footprint,CPL Rotation,Pin 1 / cathode (pad 1) as seen from top
+CN1,SPKR / 8R,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,90.0,bottom
+CN2,MOTOR / PH2,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,90.0,bottom
+CN3,ENC / PH4,JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,90.0,bottom
+CN4,MOTOR / PH2,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,270.0,top
+CN5,ENC / PH4,JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,270.0,top
+CN7,VH / 10A,JST_VH_B2P-VH_1x02_P3.96mm_Vertical,0.0,left
+D1,USBLC6-2SC6,SOT-23-6,0.0,top-left
+D2,USBLC6-4SC6,SOT-23-6,90.0,bottom-left
+D3,USBLC6-4SC6,SOT-23-6,0.0,top-left
+D4,USBLC6-4SC6,SOT-23-6,0.0,top-left
+D5,SS54,D_SMA,0.0,left
+D6,SS54,D_SMA,0.0,left
+D7,SMBJ7.0A,D_SMB,90.0,bottom
+D9,SS54,D_SMA,0.0,left
+D10,SS54,D_SMA,90.0,bottom
+F1,500mA,Fuse_1206_3216Metric,0.0,left
+F2,500mA,Fuse_1206_3216Metric,0.0,left
+F3,500mA,Fuse_1206_3216Metric,90.0,bottom
+H1,LCD / 1x08,PinHeader_1x08_P2.54mm_Vertical,90.0,left
+H2,FRONT / 1x05,PinHeader_1x05_P2.54mm_Vertical,90.0,left
+H3,TOP / REAR / 1x05,PinHeader_1x05_P2.54mm_Vertical,90.0,left
+H4,BOTTOM / 1x05,PinHeader_1x05_P2.54mm_Vertical,0.0,top
+LED1,SK6812MINI-012,LED_SK6812MINI-012_3.7x3.5mm,0.0,bottom-right
+LED2,SK6812MINI-012,LED_SK6812MINI-012_3.7x3.5mm,0.0,bottom-right
+LED3,SK6812MINI-012,LED_SK6812MINI-012_3.7x3.5mm,0.0,bottom-right
+LED4,SK6812MINI-012,LED_SK6812MINI-012_3.7x3.5mm,0.0,bottom-right
+LED5,RED / CHARGE,LED_0603_1608Metric,0.0,left
+LED6,BLUE / INPUT,LED_0603_1608Metric,0.0,left
+Q1,AO3400A,SOT-23,90.0,bottom-left
+Q6,AO3400A,SOT-23,90.0,bottom-left
+SW7,MAIN / SPDT,SW_SPDT_Shouhan_MSK12C02,0.0,top-left
+U1,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1_JLC,0.0,top-left
+U2,TCA9534PWR,TSSOP-16_4.4x5mm_P0.65mm,0.0,top-left
+U3,MAX17048G+T10,TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm,90.0,bottom-left
+U4,LSM6DS3TR-C,LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,0.0,top-left
+U5,MAX98357AETE+T,TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,0.0,top-left
+U6,ICS-43434,InvenSense_ICS-43434-6_3.5x2.65mm,0.0,top-left
+U7,74AHCT1G125,SOT-23-5,0.0,top-left
+U8,DRV8873HPWPR,HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.2x5mm,0.0,top-left
+U9,DRV8873HPWPR,HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.2x5mm,0.0,top-left
+U10,VSEL / 1x03,PinHeader_1x03_P2.54mm_Vertical,90.0,left
+U11,VSEL / 1x03,PinHeader_1x03_P2.54mm_Vertical,90.0,left
+U12,VSEL / 1x03,PinHeader_1x03_P2.54mm_Vertical,0.0,top
+U13,BQ25606RGER,Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,0.0,top-left
+U14,TLV62569DRLR,SOT-563,0.0,top-left
+U15,TPS61088RHLR,TI_RHL0020A_VQFN-20_3.5x4.5mm_P0.5mm_TPS61088,0.0,bottom-left
+U16,TPS61023DRLR,SOT-563,0.0,top-left
+USBC1,TYPE-C-31-M-12,USB_C_Receptacle_HRO_TYPE-C-31-M-12,0.0,

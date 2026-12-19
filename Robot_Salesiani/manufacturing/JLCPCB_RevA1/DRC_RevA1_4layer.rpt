@@ -1,0 +1,48 @@
+** Drc report for Robot_Salesiani.kicad_pcb **
+** Created on 2026-12-18T21:01:01 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 8 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: vincoli impostazioni scheda serigrafia; warning
+    @(111.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(123.8000 mm, 99.8500 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: vincoli impostazioni scheda serigrafia; warning
+    @(111.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(142.2000 mm, 99.8500 mm): Segment of U1 on F.Silkscreen
+[lib_footprint_mismatch]: I'impronta 'D_SMB' non corrisponde alla copia nella libreria 'Diode_SMD'
+    Local override; warning
+    @(128.7000 mm, 160.3000 mm): Footprint D7
+[lib_footprint_mismatch]: I'impronta 'L_Cyntec_APH0420_4.4x4.0mm' non corrisponde alla copia nella libreria 'Robot_Salesiani_LCSC'
+    Local override; warning
+    @(120.3000 mm, 135.4000 mm): Footprint L1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(165.3500 mm, 131.2500 mm): Segment of LED4 on F.Silkscreen
+    @(165.5000 mm, 130.3500 mm): Pad 1 [/04_HMI_Audio_IMU/PIX_4] of LED4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.3500 mm, 131.2500 mm): Segment of LED3 on F.Silkscreen
+    @(154.5000 mm, 130.3500 mm): Pad 1 [/04_HMI_Audio_IMU/PIX_3] of LED3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(132.3500 mm, 131.2500 mm): Segment of LED1 on F.Silkscreen
+    @(132.5000 mm, 130.3500 mm): Pad 1 [/04_HMI_Audio_IMU/PIX_1] of LED1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.3500 mm, 131.2500 mm): Segment of LED2 on F.Silkscreen
+    @(143.5000 mm, 130.3500 mm): Pad 1 [/04_HMI_Audio_IMU/PIX_2] of LED2 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

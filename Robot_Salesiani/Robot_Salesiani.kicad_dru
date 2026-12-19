@@ -1,5 +1,5 @@
 (version 1)
-# Robot Salesiani - JLCPCB 2-layer 1.6 mm 1 oz. Limits kept at or above jlcpcb.com/capabilities.
+# Robot Salesiani Rev A.1 - JLCPCB 4-layer JLC04161H-7628, 1.6 mm, 1 oz outer / 0.5 oz inner. Limits kept at or above jlcpcb.com/capabilities.
 (rule "JLC clearance" (constraint clearance (min 0.15mm)))
 (rule "JLC track width" (constraint track_width (min 0.15mm)))
 (rule "JLC via hole" (condition "A.Type == 'Via'") (constraint hole_size (min 0.3mm)))
@@ -10,5 +10,5 @@
 (rule "JLC silk text" (layer "?.Silkscreen") (constraint text_height (min 1.0mm)))
 # High-current nets: wide copper by design, short 0.24 mm neck-downs allowed only at fine-pitch IC pins (TPS61088 / BQ25606 / DRV8873)
 (rule "High current tracks" (condition "A.NetName == 'BAT' || A.NetName == 'VM' || A.NetName == '/03_Motors_Encoders/L_M1' || A.NetName == '/03_Motors_Encoders/L_M2' || A.NetName == '/03_Motors_Encoders/R_M1' || A.NetName == '/03_Motors_Encoders/R_M2' || A.NetName == '/02_Power_Charger/M_SW' || A.NetName == '/02_Power_Charger/CHG_SW'") (constraint track_width (min 0.24mm)))
-# USB 2.0 Full-Speed (12 Mbit/s): 0.2 mm min is adequate, impedance not controlled on a 1.6 mm 2-layer board
-(rule "USB pair" (condition "A.NetName == '/01_MCU_USB/USB_P' || A.NetName == '/01_MCU_USB/USB_N' || A.NetName == '/01_MCU_USB/USB_DP' || A.NetName == '/01_MCU_USB/USB_DM'") (constraint track_width (min 0.2mm)))
+# USB 2.0 Full-Speed (12 Mbit/s): 0.3 mm / 0.2 mm gap on L1 over In1 GND (7628 prepreg 0.21 mm) ~ 90 ohm differential (estimate)
+(rule "USB pair" (condition "A.NetName == '/01_MCU_USB/USB_P' || A.NetName == '/01_MCU_USB/USB_N' || A.NetName == '/01_MCU_USB/USB_DP' || A.NetName == '/01_MCU_USB/USB_DM'") (constraint track_width (min 0.2mm) (opt 0.3mm)) (constraint diff_pair_gap (min 0.15mm) (opt 0.2mm)))
